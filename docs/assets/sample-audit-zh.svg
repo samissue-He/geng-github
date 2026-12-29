@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 680" width="1280" height="680" role="img" aria-label="geng-github 合成样例审计报告（synth-org/sample-skill）">
+  <defs>
+    <pattern id="exempt-band" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#1D6F8A" fill-opacity="0.10"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#1D6F8A" stroke-opacity="0.28" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+
+  <!-- Crisp self-contained white publication sheet with subtle frame -->
+  <rect x="0.5" y="0.5" width="1279" height="679" rx="6" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1"/>
+
+  <!-- ===== MASTHEAD ===== -->
+  <g transform="translate(36, 24)">
+    <circle cx="9" cy="9" r="6.5" fill="none" stroke="#1D6F8A" stroke-width="1.4"/>
+    <line x1="9" y1="0.5" x2="9" y2="4.5" stroke="#182026" stroke-width="1.4"/>
+    <line x1="9" y1="13.5" x2="9" y2="17.5" stroke="#182026" stroke-width="1.4"/>
+    <line x1="0.5" y1="9" x2="4.5" y2="9" stroke="#182026" stroke-width="1.4"/>
+    <line x1="13.5" y1="9" x2="17.5" y2="9" stroke="#182026" stroke-width="1.4"/>
+    <circle cx="9" cy="9" r="1.7" fill="#C97A16"/>
+    <text x="26" y="13" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="11" font-weight="600" fill="#52606D">GitHub 耿同学 · 开源仓库真实性与安全审计单（合成样例）</text>
+  </g>
+  <text x="36" y="68" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="24" font-weight="700" letter-spacing="-0.02em" fill="#182026">synth-org/sample-skill</text>
+  <text x="36" y="88" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="10.8" fill="#52606D">模式：统一审计   ·   时间：2026-12-23 UTC   ·   API 消耗：9/30   ·   覆盖率：100%</text>
+
+  <!-- Separated Dual-Axis Verdict Plate (Top Right) -->
+  <rect x="816" y="24" width="428" height="62" rx="3" fill="#FAFBFC" stroke="#CBD5E1" stroke-width="1"/>
+  <line x1="1062" y1="24" x2="1062" y2="86" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="834" y="44" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="9.2" font-weight="700" letter-spacing="0.06em" fill="#64748B">活动真实性评级</text>
+  <circle cx="839" cy="66" r="4.2" fill="#1D6F8A"/>
+  <text x="850" y="70" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="13.5" font-weight="700" fill="#182026">等级 A · 自然有机</text>
+
+  <text x="1080" y="44" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="9.2" font-weight="700" letter-spacing="0.06em" fill="#64748B">静态安全评级</text>
+  <circle cx="1085" cy="66" r="4.2" fill="#15803D"/>
+  <text x="1096" y="70" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="13.5" font-weight="700" fill="#15803D">通过 · 0 / 100</text>
+
+  <line x1="36" y1="100" x2="1244" y2="100" stroke="#182026" stroke-width="1.8"/>
+
+  <!-- Strict Verdict Separation Notice Strip -->
+  <rect x="36" y="110" width="1208" height="26" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="36" y="110" width="3.5" height="26" fill="#1D6F8A"/>
+  <text x="50" y="127" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="10.4" fill="#52606D">
+    <tspan font-weight="700" fill="#182026">严格结论分离：</tspan> 流量真实性与零执行静态安全为两套完全独立的指标，永不合并加权。
+  </text>
+
+  <!-- ===== MIDDLE LEFT: DAILY STAR & WAVE TOMOGRAPHY ===== -->
+  <rect x="36" y="148" width="746" height="264" rx="3" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="54" y="172" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="13.2" font-weight="700" fill="#182026">每日 Star 增量与波次层析</text>
+  <text x="54" y="188" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="10" fill="#52606D">观测到的每日 Star 增量曲线，标注已豁免的发版传播波次与基线中位数。</text>
+  <rect x="598" y="158" width="166" height="22" rx="3" fill="#F0F8FA" stroke="#B8DCE6" stroke-width="1"/>
+  <text x="681" y="172.5" text-anchor="middle" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="9.6" font-weight="600" fill="#1D6F8A">30 天 · 1 个波次（W1 豁免）</text>
+
+  <!-- Plot Gridlines (0, 1000, 2000) -->
+  <line x1="84.0" y1="206.0" x2="756.0" y2="206.0" stroke="#EDF2F7" stroke-width="1"/>
+  <line x1="84.0" y1="279.0" x2="756.0" y2="279.0" stroke="#EDF2F7" stroke-width="1"/>
+  <line x1="84.0" y1="352.0" x2="756.0" y2="352.0" stroke="#94A3B8" stroke-width="1"/>
+  <text x="74.0" y="210.0" text-anchor="end" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="9.5" fill="#64748B">2,000</text>
+  <text x="74.0" y="283.0" text-anchor="end" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="9.5" fill="#64748B">1,000</text>
+  <text x="74.0" y="356.0" text-anchor="end" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="9.5" fill="#64748B">0</text>
+
+  <!-- Viral-exempt wave band around Dec 10–12 burst -->
+  <rect x="467.9" y="206.0" width="66.3" height="146.0" fill="url(#exempt-band)"/>
+  <line x1="467.9" y1="206.0" x2="467.9" y2="352.0" stroke="#1D6F8A" stroke-opacity="0.45" stroke-width="1"/>
+  <line x1="534.3" y1="206.0" x2="534.3" y2="352.0" stroke="#1D6F8A" stroke-opacity="0.45" stroke-width="1"/>
+
+  <!-- Release / External Catalyst vertical marker on Dec 10 -->
+  <line x1="477.9" y1="206.0" x2="477.9" y2="352.0" stroke="#C97A16" stroke-width="1.3" stroke-dasharray="3.5 2.5"/>
+  <polygon points="477.9,202.0 482.1,206.2 477.9,210.4 473.7,206.2" fill="#C97A16"/>
+  <text x="466.1" y="222.0" text-anchor="end" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="9.4" font-weight="700" fill="#9A5B0B" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">v1.0.0 发版 + 外部催化</text>
+  <text x="466.1" y="234.0" text-anchor="end" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="8.8" fill="#52606D" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">12-10 · 豁免因子 0.90</text>
+
+  <!-- Median baseline dashed line -->
+  <line x1="84.0" y1="350.6" x2="756.0" y2="350.6" stroke="#64748B" stroke-width="1" stroke-dasharray="4 3"/>
+
+  <!-- Exact 30-day observed daily stars curve -->
+  <polygon points="84.0,352.0 84.0,350.7 107.2,350.6 130.3,350.5 153.5,350.7 176.7,350.6 199.9,350.5 223.0,350.7 246.2,350.6 269.4,350.5 292.6,350.7 315.7,350.6 338.9,350.5 362.1,350.7 385.2,350.6 408.4,350.5 431.6,350.7 454.8,350.6 477.9,220.6 501.1,213.3 524.3,293.6 547.4,350.5 570.6,350.7 593.8,350.6 617.0,350.5 640.1,350.7 663.3,350.6 686.5,350.5 709.7,350.7 732.8,350.6 756.0,350.5 756.0,352.0" fill="#1D6F8A" fill-opacity="0.11"/>
+  <polyline points="84.0,350.7 107.2,350.6 130.3,350.5 153.5,350.7 176.7,350.6 199.9,350.5 223.0,350.7 246.2,350.6 269.4,350.5 292.6,350.7 315.7,350.6 338.9,350.5 362.1,350.7 385.2,350.6 408.4,350.5 431.6,350.7 454.8,350.6 477.9,220.6 501.1,213.3 524.3,293.6 547.4,350.5 570.6,350.7 593.8,350.6 617.0,350.5 640.1,350.7 663.3,350.6 686.5,350.5 709.7,350.7 732.8,350.6 756.0,350.5" fill="none" stroke="#1D6F8A" stroke-width="2.1" stroke-linejoin="round"/>
+  <circle cx="501.1" cy="213.3" r="3.6" fill="#FFFFFF" stroke="#1D6F8A" stroke-width="2"/>
+  <text x="513.1" y="217.3" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="9.4" font-weight="700" fill="#1D6F8A" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">峰值 1,900/日</text>
+
+  <!-- X-axis date ticks -->
+  <text x="84.0" y="368.0" text-anchor="start" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="9.5" fill="#64748B">11-23</text><text x="246.2" y="368.0" text-anchor="middle" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="9.5" fill="#64748B">11-30</text><text x="408.4" y="368.0" text-anchor="middle" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="9.5" fill="#64748B">12-07</text><text x="570.6" y="368.0" text-anchor="middle" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="9.5" fill="#64748B">12-14</text><text x="756.0" y="368.0" text-anchor="end" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="9.5" fill="#64748B">12-22</text>
+
+  <!-- Chart Legend Strip -->
+  <g transform="translate(54, 386)" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="9.5" fill="#52606D">
+    <line x1="0" y1="6" x2="15" y2="6" stroke="#1D6F8A" stroke-width="2"/>
+    <text x="20" y="9.5">观测每日 Star</text>
+    <line x1="156" y1="6" x2="171" y2="6" stroke="#64748B" stroke-width="1.3" stroke-dasharray="3.5 2.5"/>
+    <text x="176" y="9.5">基线中位数（19/日）</text>
+    <rect x="342" y="1" width="12" height="10" fill="url(#exempt-band)" stroke="#1D6F8A" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="359" y="9.5">外部传播豁免波次（W1）</text>
+    <polygon points="534,2 538,6 534,10 530,6" fill="#C97A16"/>
+    <text x="544" y="9.5">发版 / 外部催化</text>
+  </g>
+
+  <!-- ===== MIDDLE RIGHT: NET ORGANIC ESTIMATE + SEPARATED STATIC SAFETY ===== -->
+  <rect x="802" y="148" width="442" height="156" rx="3" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="822" y="172" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="13.2" font-weight="700" fill="#182026">净有机星数估算</text>
+  <text x="1224" y="172" text-anchor="end" font-family='Georgia, "Times New Roman", serif' font-size="11.5" fill="#1D6F8A">
+    <tspan font-style="italic">S</tspan><tspan baseline-shift="sub" font-size="8">organic</tspan>
+  </text>
+
+  <text x="822" y="212" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="32" font-weight="700" fill="#1D6F8A">5,013</text>
+  <text x="916" y="201" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="10.5" fill="#3E4C59">总计 5,013 星</text>
+  <text x="916" y="215" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="9.8" font-weight="600" fill="#1D6F8A">90% Wilson 置信区间：4,633–5,013</text>
+
+  <!-- CI Track Bar (4,633–5,013 of 5,013) -->
+  <rect x="822.0" y="229" width="402.0" height="10" rx="1.5" fill="#EEF2F6" stroke="#D8DEE6" stroke-width="0.8"/>
+  <rect x="822.0" y="229" width="402.0" height="10" rx="1.5" fill="#1D6F8A" fill-opacity="0.18"/>
+  <rect x="1193.5" y="226" width="30.5" height="16" fill="#1D6F8A" fill-opacity="0.42" stroke="#1D6F8A" stroke-width="1.4"/>
+  <line x1="1224.0" y1="224" x2="1224.0" y2="244" stroke="#182026" stroke-width="2.2"/>
+
+  <!-- 4 compact KPI readouts -->
+  <line x1="822" y1="254" x2="1224" y2="254" stroke="#EDF2F7" stroke-width="1"/>
+  <g transform="translate(822, 270)" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif'>
+    <text x="0" y="0" font-size="9.2" fill="#64748B">异常置信度 <tspan font-family='Georgia, "Times New Roman", serif' font-style="italic">C</tspan></text>
+    <text x="0" y="18" font-size="14" font-weight="700" fill="#182026">0.08</text>
+    <text x="104" y="0" font-size="9.2" fill="#64748B">佐证信号族</text>
+    <text x="104" y="18" font-size="14" font-weight="700" fill="#182026">1 / 4</text>
+    <text x="208" y="0" font-size="9.2" fill="#64748B">已隔离星数</text>
+    <text x="208" y="18" font-size="14" font-weight="700" fill="#182026">0</text>
+    <text x="312" y="0" font-size="9.2" fill="#64748B">传播豁免</text>
+    <text x="312" y="18" font-size="14" font-weight="700" fill="#C97A16">0.90</text>
+  </g>
+
+  <!-- Bottom card: Independent Static Safety -->
+  <rect x="802" y="316" width="442" height="96" rx="3" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="822" y="340" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="13.2" font-weight="700" fill="#182026">零执行静态安全检查</text>
+  <rect x="1158" y="325" width="66" height="22" rx="3" fill="#ECFDF5" stroke="#86EFAC" stroke-width="1"/>
+  <text x="1191" y="339.5" text-anchor="middle" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="10.2" font-weight="700" fill="#15803D">通过</text>
+
+  <!-- Safety risk meter (0/100 with threshold ticks at 15, 40, 70) -->
+  <text x="822" y="374" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="22" font-weight="700" fill="#15803D">0</text>
+  <text x="842" y="374" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="11" fill="#64748B">/ 100</text>
+  <g transform="translate(894, 360)">
+    <rect x="0" y="0" width="330" height="10" rx="2" fill="#EEF2F6" stroke="#D8DEE6" stroke-width="0.8"/>
+    <rect x="0" y="0" width="4" height="10" rx="1.5" fill="#15803D"/>
+    <line x1="49.5" y1="-3" x2="49.5" y2="13" stroke="#94A3B8" stroke-width="1"/>
+    <line x1="132" y1="-3" x2="132" y2="13" stroke="#94A3B8" stroke-width="1"/>
+    <line x1="231" y1="-3" x2="231" y2="13" stroke="#C83E2B" stroke-width="1.2"/>
+    <text x="0" y="22" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="8.2" fill="#64748B">0</text>
+    <text x="49.5" y="22" text-anchor="middle" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="8.2" fill="#64748B">15</text>
+    <text x="132" y="22" text-anchor="middle" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="8.2" fill="#64748B">40</text>
+    <text x="231" y="22" text-anchor="middle" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="8.2" fill="#C83E2B">70</text>
+    <text x="330" y="22" text-anchor="end" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="8.2" fill="#64748B">100</text>
+  </g>
+  <text x="822" y="400" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="9.6" fill="#52606D">扫描 2 个文件 · 0 项风险 · 完整扫描 · 绝不执行目标代码</text>
+
+  <!-- ===== BOTTOM LEFT: FOUR ORTHOGONAL SIGNAL FAMILIES ===== -->
+  <rect x="36" y="426" width="746" height="196" rx="3" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="54" y="450" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="13.2" font-weight="700" fill="#182026">四族正交信号评分</text>
+  <text x="54" y="466" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="10" fill="#52606D">显著异常 / 高度异常需至少 2 个独立信号族达到 0.45 合取门控阈值。</text>
+
+  <!-- 0.45 conjunction gate vertical dashed line -->
+  <line x1="326.0" y1="478" x2="326.0" y2="604" stroke="#182026" stroke-width="1.2" stroke-dasharray="3.5 2.5"/>
+  <text x="326.0" y="615" text-anchor="middle" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="9" font-weight="700" fill="#182026">τ = 0.45 门控</text>
+
+  <text x="170.0" y="497" text-anchor="end" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="10.8" font-weight="600" fill="#182026">时序节律</text><rect x="182.0" y="486" width="320.0" height="14" rx="2" fill="#F1F5F9"/><rect x="182.0" y="486" width="320.0" height="14" rx="2" fill="#C97A16" fill-opacity="0.85"/><text x="514.0" y="497" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="9.8" font-weight="700" fill="#9A5B0B">1.00（仅单族 · 传播豁免 0.90）</text><text x="170.0" y="528" text-anchor="end" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="10.8" font-weight="600" fill="#182026">账号结构</text><rect x="182.0" y="517" width="320.0" height="14" rx="2" fill="#F1F5F9"/><rect x="182.0" y="517" width="2.5" height="14" rx="2" fill="#1D6F8A" fill-opacity="0.28"/><text x="514.0" y="528" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="9.8" font-weight="500" fill="#3E4C59">0.00（20 抽样账号 · 共星图正常）</text><text x="170.0" y="559" text-anchor="end" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="10.8" font-weight="600" fill="#182026">包下载遥测</text><rect x="182.0" y="548" width="320.0" height="14" rx="2" fill="#F1F5F9"/><rect x="182.0" y="548" width="2.5" height="14" rx="2" fill="#1D6F8A" fill-opacity="0.28"/><text x="514.0" y="559" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="9.8" font-weight="500" fill="#3E4C59">0.00（1,850 次 Release 资产下载）</text><text x="170.0" y="590" text-anchor="end" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="10.8" font-weight="600" fill="#182026">工程互动耦合</text><rect x="182.0" y="579" width="320.0" height="14" rx="2" fill="#F1F5F9"/><rect x="182.0" y="579" width="57.3" height="14" rx="2" fill="#1D6F8A" fill-opacity="0.85"/><text x="514.0" y="590" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="9.8" font-weight="500" fill="#3E4C59">0.18（45 Issue · 18 PR · 85 分叉）</text>
+
+  <!-- ===== BOTTOM RIGHT: ACTIVE DUAL-AXIS RUBRIC SCALES ===== -->
+  <rect x="802" y="426" width="442" height="196" rx="3" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="822" y="450" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="13.2" font-weight="700" fill="#182026">当前双轴评级位置</text>
+
+  <!-- Activity Grade Strip (A active) -->
+  <text x="822" y="474" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="9.6" font-weight="700" fill="#52606D">活动真实性（A–E | U）</text>
+  <g transform="translate(822, 484)" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="12.5" font-weight="700">
+    <rect x="0" y="0" width="60" height="34" rx="3" fill="#1D6F8A" stroke="#182026" stroke-width="2"/>
+    <text x="30" y="22" text-anchor="middle" fill="#FFFFFF">A</text>
+    <rect x="66" y="0" width="60" height="34" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="96" y="22" text-anchor="middle" fill="#64748B">B</text>
+    <rect x="132" y="0" width="60" height="34" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="162" y="22" text-anchor="middle" fill="#64748B">C</text>
+    <rect x="198" y="0" width="60" height="34" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="228" y="22" text-anchor="middle" fill="#64748B">D</text>
+    <rect x="264" y="0" width="60" height="34" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="294" y="22" text-anchor="middle" fill="#64748B">E</text>
+    <line x1="334" y1="3" x2="334" y2="31" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="2.5 2"/>
+    <rect x="342" y="0" width="60" height="34" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="372" y="22" text-anchor="middle" fill="#64748B">U</text>
+  </g>
+
+  <!-- Static Safety Strip (Pass active) -->
+  <text x="822" y="544" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="9.6" font-weight="700" fill="#52606D">静态安全（通过 → 阻断）</text>
+  <g transform="translate(822, 554)" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="11.2" font-weight="700">
+    <rect x="0" y="0" width="95" height="32" rx="3" fill="#15803D" stroke="#182026" stroke-width="2"/>
+    <text x="47.5" y="20.5" text-anchor="middle" fill="#FFFFFF">通过</text>
+    <rect x="102" y="0" width="95" height="32" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="149.5" y="20.5" text-anchor="middle" fill="#64748B">留意</text>
+    <rect x="204" y="0" width="95" height="32" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="251.5" y="20.5" text-anchor="middle" fill="#64748B">复核</text>
+    <rect x="306" y="0" width="96" height="32" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="354" y="20.5" text-anchor="middle" fill="#64748B">阻断</text>
+  </g>
+
+  <!-- ===== FOOTER ===== -->
+  <line x1="36" y1="640" x2="1244" y2="640" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="36" y="661" font-family='"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif' font-size="9.8" fill="#52606D">
+    <tspan font-weight="700" fill="#182026">合成样例与非归因声明：</tspan> 由内置合成夹具 tests/fixtures/e2e_viral_launch.json（synth-org/sample-skill）直接渲染；统计信号仅衡量可观测模式，不作意图归因。
+  </text>
+</svg>

@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geng-github"
+version = "1.0.0"
+description = "geng-github audits GitHub activity without full stargazer lists: wave isolation for net organic stars, co-star 2-core graphs, and 4-family conjunction scoring. The stdlib-only Python CLI and Agent Skill separately scan Skill/MCP text and AST without executing code."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = []
+keywords = [
+    "agent-skills",
+    "mcp",
+    "ai-agents",
+    "github",
+    "github-api",
+    "anomaly-detection",
+    "static-analysis",
+    "supply-chain-security",
+    "security",
+    "python",
+    "cli",
+    "zero-dependencies",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+    "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.urls]
+Homepage = "https://github.com/samissue-He/geng-github"
+Repository = "https://github.com/samissue-He/geng-github"
+Issues = "https://github.com/samissue-He/geng-github/issues"
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+geng-github = "geng_github.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

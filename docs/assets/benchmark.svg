@@ -1,0 +1,505 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 820" width="1440" height="820" role="img" aria-label="geng-github empirical cold-cache benchmark: paired Bare Agent vs Skill comparison and 12-case blind CLI sweep">
+  <defs>
+    <!-- Crisp diagonal tint hatch for cached tokens / reasoning overhead -->
+    <pattern id="slate-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#E2E8F0"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#94A3B8" stroke-opacity="0.35" stroke-width="1.2"/>
+    </pattern>
+    <pattern id="teal-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#D4EAF0"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#1D6F8A" stroke-opacity="0.28" stroke-width="1.2"/>
+    </pattern>
+    <marker id="arr-teal-sm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 1.4 L 8.6 5 L 0 8.6 z" fill="#1D6F8A"/>
+    </marker>
+  </defs>
+
+  <!-- Crisp pure white publication canvas -->
+  <rect width="1440" height="820" fill="#FFFFFF"/>
+
+  <!-- ===== HEADER ===== -->
+  <text x="44" y="40" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.02em" fill="#182026">
+    Empirical Cold-Cache Benchmark
+  </text>
+  <text x="44" y="60" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="12" fill="#52606D">
+    Transcript-verified single-environment measurements (100% desensitized · empty cache · identical model).
+  </text>
+  <text x="1396" y="46" text-anchor="end" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="10.4" fill="#64748B">
+    Panel A: Paired A/B Audit (n = 1 repo) · Panel B: Blind Cold-Cache Sweep (n = 12 runs)
+  </text>
+  <line x1="44" y1="76" x2="1396" y2="76" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- ======================================================================= -->
+  <!-- PANEL A (LEFT): PAIRED COLD-START A/B AUDIT (BARE AGENT VS SKILL)       -->
+  <!-- ======================================================================= -->
+  <text x="44" y="101" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="10.4" font-weight="700" letter-spacing="0.07em" fill="#182026">
+    A · PAIRED COLD-START AGENT AUDIT (SAME PUBLIC REPO · EMPTY CACHE)
+  </text>
+
+  <!-- Panel A Local Legend -->
+  <g font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9.8" fill="#3E4C59">
+    <circle cx="49" cy="119" r="3.8" fill="#334155"/>
+    <text x="58" y="122.5">Bare Agent</text>
+    <circle cx="132" cy="119" r="3.8" fill="#1D6F8A"/>
+    <text x="141" y="122.5">geng-github</text>
+  </g>
+
+  <!-- ===== SUB-CHART A1: TOTAL & UNCACHED TOKENS (0 - 500k, x0=150..570, w=420) ===== -->
+  <text x="44" y="150" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#182026">
+    Token Consumption
+  </text>
+  <g font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9.2" fill="#52606D">
+    <rect x="330" y="140" width="11" height="9" rx="1.2" fill="#334155"/>
+    <text x="346" y="148">Uncached (New + Out)</text>
+    <rect x="468" y="140" width="11" height="9" rx="1.2" fill="url(#slate-hatch)" stroke="#94A3B8" stroke-width="0.7"/>
+    <text x="484" y="148">Cache Read</text>
+  </g>
+
+  <!-- Vertical gridlines for 0..500k (x0=150, w=420 => 84px per 100k) -->
+  <g stroke="#E2E8F0" stroke-width="1">
+    <line x1="150" y1="164" x2="150" y2="264"/>
+    <line x1="234" y1="164" x2="234" y2="264" stroke-dasharray="2.5 2.5"/>
+    <line x1="318" y1="164" x2="318" y2="264" stroke-dasharray="2.5 2.5"/>
+    <line x1="402" y1="164" x2="402" y2="264" stroke-dasharray="2.5 2.5"/>
+    <line x1="486" y1="164" x2="486" y2="264" stroke-dasharray="2.5 2.5"/>
+    <line x1="570" y1="164" x2="570" y2="264" stroke-dasharray="2.5 2.5"/>
+  </g>
+  <g font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#64748B" text-anchor="middle">
+    <text x="150" y="277">0</text>
+    <text x="234" y="277">100k</text>
+    <text x="318" y="277">200k</text>
+    <text x="402" y="277">300k</text>
+    <text x="486" y="277">400k</text>
+    <text x="570" y="277">500k</text>
+  </g>
+
+  <!-- Bare Agent bar: Uncached 100,767 (84.6px) + Cache 383,251 (322.0px) = 484,018 (406.6px => x=556.6) -->
+  <text x="140" y="186" text-anchor="end" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#182026">Bare Agent</text>
+  <text x="140" y="199" text-anchor="end" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#64748B">8 turns · 3 web</text>
+  <rect x="150" y="173" width="84.6" height="26" fill="#334155"/>
+  <rect x="234.6" y="173" width="322.0" height="26" fill="url(#slate-hatch)" stroke="#94A3B8" stroke-width="0.8"/>
+  <text x="192.3" y="189.5" text-anchor="middle" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">100.8k</text>
+  <text x="395.6" y="189.5" text-anchor="middle" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#475569">383.3k cache</text>
+  <text x="564" y="190" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#182026">484.0k</text>
+
+  <!-- geng-github Skill bar: Uncached 42,490 (35.7px) + Cache 93,226 (78.3px) = 135,716 (114.0px => x=264.0) -->
+  <text x="140" y="234" text-anchor="end" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#1D6F8A">geng-github</text>
+  <text x="140" y="247" text-anchor="end" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#1D6F8A">4 turns · 0 web</text>
+  <rect x="150" y="221" width="35.7" height="26" fill="#1D6F8A"/>
+  <rect x="185.7" y="221" width="78.3" height="26" fill="url(#teal-hatch)" stroke="#1D6F8A" stroke-opacity="0.55" stroke-width="0.8"/>
+  <text x="167.8" y="237.5" text-anchor="middle" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#FFFFFF">42.5k</text>
+  <text x="224.8" y="237.5" text-anchor="middle" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="8.4" fill="#145266">93.2k</text>
+  <text x="272" y="238" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#1D6F8A">135.7k</text>
+
+  <!-- Visual savings span bracket carved between 135.7k and 484.0k -->
+  <path d="M 326 234 L 556.6 234 L 556.6 202" fill="none" stroke="#1D6F8A" stroke-width="1.3" stroke-dasharray="3.5 2.5"/>
+  <rect x="348" y="219" width="188" height="28" rx="4" fill="#F0F8FA" stroke="#1D6F8A" stroke-width="1"/>
+  <text x="442" y="232" text-anchor="middle" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#1D6F8A">−72.0% total (3.57× fewer)</text>
+  <text x="442" y="243" text-anchor="middle" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="8.6" fill="#3E4C59">−57.8% uncached · −84.4% output</text>
+
+  <!-- ===== SUB-CHART A2: WALL-CLOCK TIME (0 - 180 s, x0=150..570, w=420) ===== -->
+  <text x="44" y="316" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#182026">
+    End-to-End Wall-Clock Time
+  </text>
+  <g font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9.2" fill="#52606D">
+    <rect x="352" y="306" width="11" height="9" rx="1.2" fill="#334155"/>
+    <text x="368" y="314">CLI / Shell</text>
+    <rect x="432" y="306" width="11" height="9" rx="1.2" fill="url(#slate-hatch)" stroke="#94A3B8" stroke-width="0.7"/>
+    <text x="448" y="314">LLM Reasoning &amp; Search</text>
+  </g>
+
+  <!-- Gridlines 0..180s (x0=150, w=420 => 140px per 60s) -->
+  <g stroke="#E2E8F0" stroke-width="1">
+    <line x1="150" y1="330" x2="150" y2="430"/>
+    <line x1="290" y1="330" x2="290" y2="430" stroke-dasharray="2.5 2.5"/>
+    <line x1="430" y1="330" x2="430" y2="430" stroke-dasharray="2.5 2.5"/>
+    <line x1="570" y1="330" x2="570" y2="430" stroke-dasharray="2.5 2.5"/>
+  </g>
+  <g font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#64748B" text-anchor="middle">
+    <text x="150" y="443">0 s</text>
+    <text x="290" y="443">60 s</text>
+    <text x="430" y="443">120 s</text>
+    <text x="570" y="443">180 s</text>
+  </g>
+
+  <!-- Bare Agent: 35.9s cmd (83.8px) + 134.1s LLM (312.9px) = 170.0s (396.7px => x=546.7) -->
+  <text x="140" y="356" text-anchor="end" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#182026">Bare Agent</text>
+  <rect x="150" y="339" width="83.8" height="26" fill="#334155"/>
+  <rect x="233.8" y="339" width="312.9" height="26" fill="url(#slate-hatch)" stroke="#94A3B8" stroke-width="0.8"/>
+  <text x="191.9" y="355.5" text-anchor="middle" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">35.9 s</text>
+  <text x="390.2" y="355.5" text-anchor="middle" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#475569">134.1 s reasoning + search</text>
+  <text x="554" y="356" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#182026">170.0 s</text>
+
+  <!-- geng-github Skill: 22.8s CLI (53.2px) + 23.2s LLM (54.1px) = 46.0s (107.3px => x=257.3) -->
+  <text x="140" y="404" text-anchor="end" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#1D6F8A">geng-github</text>
+  <rect x="150" y="387" width="53.2" height="26" fill="#1D6F8A"/>
+  <rect x="203.2" y="387" width="54.1" height="26" fill="url(#teal-hatch)" stroke="#1D6F8A" stroke-opacity="0.55" stroke-width="0.8"/>
+  <text x="176.6" y="403.5" text-anchor="middle" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#FFFFFF">22.8 s</text>
+  <text x="230.2" y="403.5" text-anchor="middle" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="8.4" fill="#145266">23.2 s</text>
+  <text x="265" y="404" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#1D6F8A">46.0 s</text>
+
+  <!-- Wall-clock delta bracket -->
+  <path d="M 316 400 L 546.7 400 L 546.7 368" fill="none" stroke="#1D6F8A" stroke-width="1.3" stroke-dasharray="3.5 2.5"/>
+  <rect x="348" y="386" width="184" height="26" rx="4" fill="#F0F8FA" stroke="#1D6F8A" stroke-width="1"/>
+  <text x="440" y="403" text-anchor="middle" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#1D6F8A">−72.9% wall time (3.70× faster)</text>
+
+  <!-- ===== SUB-CHART A3: PAIRED AUXILIARY EFFICIENCY STRIP ===== -->
+  <line x1="44" y1="472" x2="626" y2="472" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="44" y="492" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9.6" font-weight="700" letter-spacing="0.06em" fill="#52606D">
+    PAIRED RUN AUXILIARY FOOTPRINT
+  </text>
+
+  <g transform="translate(44, 508)">
+    <text x="0" y="10" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9.5" fill="#52606D">LLM Turns</text>
+    <text x="0" y="34" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#334155">8</text>
+    <line x1="20" y1="28" x2="54" y2="28" stroke="#1D6F8A" stroke-width="1.8" marker-end="url(#arr-teal-sm)"/>
+    <text x="64" y="34" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#1D6F8A">4</text>
+    <text x="86" y="33" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#1D6F8A">−50%</text>
+    <text x="0" y="51" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="8.8" fill="#64748B">1 CLI run + synthesis</text>
+  </g>
+
+  <g transform="translate(232, 508)">
+    <text x="0" y="10" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9.5" fill="#52606D">GitHub API Calls</text>
+    <text x="0" y="34" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#334155">25</text>
+    <line x1="30" y1="28" x2="64" y2="28" stroke="#1D6F8A" stroke-width="1.8" marker-end="url(#arr-teal-sm)"/>
+    <text x="74" y="34" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#1D6F8A">16</text>
+    <text x="104" y="33" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#1D6F8A">−36%</text>
+    <text x="0" y="51" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="8.8" fill="#64748B">within 30-call cap</text>
+  </g>
+
+  <g transform="translate(426, 508)">
+    <text x="0" y="10" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9.5" fill="#52606D">Output Tokens</text>
+    <text x="0" y="34" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#334155">17.5k</text>
+    <line x1="54" y1="28" x2="84" y2="28" stroke="#1D6F8A" stroke-width="1.8" marker-end="url(#arr-teal-sm)"/>
+    <text x="94" y="34" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#1D6F8A">2.7k</text>
+    <text x="138" y="33" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#1D6F8A">−84%</text>
+    <text x="0" y="51" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="8.8" fill="#64748B">CLI JSON 3.9 KB (~1.0k tok)</text>
+  </g>
+
+  <!-- ===== SUB-CHART A4: PAIRED REDUCTION SUMMARY (BALANCES 12-ROW PANEL B) ===== -->
+  <line x1="44" y1="582" x2="626" y2="582" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="44" y="602" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9.6" font-weight="700" letter-spacing="0.06em" fill="#52606D">
+    RELATIVE REDUCTION · GENG-GITHUB VS BARE AGENT
+  </text>
+
+  <!-- Mini horizontal bar chart: 0% to −100% (x0=206..566, w=360 => 3.6 px/pct) -->
+  <g stroke="#E2E8F0" stroke-width="1">
+    <line x1="206" y1="616" x2="206" y2="700"/>
+    <line x1="296" y1="616" x2="296" y2="700" stroke-dasharray="2.5 2.5"/>
+    <line x1="386" y1="616" x2="386" y2="700" stroke-dasharray="2.5 2.5"/>
+    <line x1="476" y1="616" x2="476" y2="700" stroke-dasharray="2.5 2.5"/>
+    <line x1="566" y1="616" x2="566" y2="700" stroke-dasharray="2.5 2.5"/>
+  </g>
+  <g font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="8.4" fill="#64748B" text-anchor="middle">
+    <text x="206" y="711">0%</text>
+    <text x="296" y="711">−25%</text>
+    <text x="386" y="711">−50%</text>
+    <text x="476" y="711">−75%</text>
+    <text x="566" y="711">−100%</text>
+  </g>
+  <g font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9.4">
+    <!-- Output tokens: −84.4% (303.8px) -->
+    <text x="196" y="627" text-anchor="end" fill="#3E4C59">Output tokens</text>
+    <rect x="206" y="620" width="303.8" height="7" rx="1.5" fill="#1D6F8A"/>
+    <text x="515" y="627" font-weight="700" fill="#1D6F8A">−84.4%</text>
+
+    <!-- Wall time: −72.9% (262.4px) -->
+    <text x="196" y="641" text-anchor="end" fill="#3E4C59">Wall-clock time</text>
+    <rect x="206" y="634" width="262.4" height="7" rx="1.5" fill="#1D6F8A" fill-opacity="0.86"/>
+    <text x="474" y="641" font-weight="700" fill="#1D6F8A">−72.9%</text>
+
+    <!-- Total tokens: −72.0% (259.2px) -->
+    <text x="196" y="655" text-anchor="end" fill="#3E4C59">Total tokens</text>
+    <rect x="206" y="648" width="259.2" height="7" rx="1.5" fill="#1D6F8A" fill-opacity="0.78"/>
+    <text x="471" y="655" font-weight="700" fill="#1D6F8A">−72.0%</text>
+
+    <!-- Uncached tokens: −57.8% (208.1px) -->
+    <text x="196" y="669" text-anchor="end" fill="#3E4C59">Uncached tokens</text>
+    <rect x="206" y="662" width="208.1" height="7" rx="1.5" fill="#4E96AE"/>
+    <text x="420" y="669" font-weight="600" fill="#3E4C59">−57.8%</text>
+
+    <!-- LLM turns: −50.0% (180.0px) -->
+    <text x="196" y="683" text-anchor="end" fill="#3E4C59">LLM turns</text>
+    <rect x="206" y="676" width="180.0" height="7" rx="1.5" fill="#4E96AE" fill-opacity="0.85"/>
+    <text x="392" y="683" font-weight="600" fill="#3E4C59">−50.0%</text>
+
+    <!-- API calls: −36.0% (129.6px) -->
+    <text x="196" y="697" text-anchor="end" fill="#3E4C59">GitHub API calls</text>
+    <rect x="206" y="690" width="129.6" height="7" rx="1.5" fill="#64748B" fill-opacity="0.72"/>
+    <text x="342" y="697" font-weight="600" fill="#3E4C59">−36.0%</text>
+  </g>
+
+  <!-- Quiet Methodological Controls note -->
+  <line x1="44" y1="726" x2="626" y2="726" stroke="#F1F5F9" stroke-width="1"/>
+  <text x="44" y="743" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#64748B">
+    <tspan font-weight="700" fill="#3E4C59">Controls:</tspan> Empty HTTP/ETag cache before every run · hard 30-call budget · zero-execution scanner uses 0 API calls.
+  </text>
+  <text x="44" y="758" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#64748B">
+    Bilingual HTML/PNG smoke tests: 0.07–3.16 s offline (zero external CDNs).
+  </text>
+
+  <!-- Vertical divider between Panel A and Panel B -->
+  <line x1="664" y1="92" x2="664" y2="762" stroke="#E2E8F0" stroke-width="1.2"/>
+
+  <!-- ======================================================================= -->
+  <!-- PANEL B (RIGHT): 12-CASE BLIND COLD-CACHE CLI SWEEP                     -->
+  <!-- ======================================================================= -->
+  <text x="692" y="101" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="10.4" font-weight="700" letter-spacing="0.07em" fill="#182026">
+    B · TWELVE-CASE BLIND COLD-CACHE CLI SWEEP (12/12 EXIT 0 · SAFETY PASS)
+  </text>
+
+  <!-- Panel B Local Legend -->
+  <g font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9.6" fill="#3E4C59">
+    <rect x="692" y="113" width="11" height="11" rx="2" fill="#1D6F8A"/>
+    <text x="708" y="122">Grade A</text>
+    <rect x="764" y="113" width="11" height="11" rx="2" fill="#C97A16"/>
+    <text x="780" y="122">Grade C</text>
+    <rect x="836" y="113" width="11" height="11" rx="2" fill="#C83E2B"/>
+    <text x="852" y="122">Grade D</text>
+    <rect x="908" y="113" width="11" height="11" rx="2" fill="#F1F5F9" stroke="#64748B" stroke-width="1.1"/>
+    <text x="924" y="122">Abstain (U)</text>
+  </g>
+
+  <!-- Small-multiple column headers -->
+  <g font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#52606D">
+    <text x="692" y="140">Archetype &amp; Grade</text>
+    <text x="916" y="140">Confidence <tspan font-family="Georgia, Times New Roman, serif" font-style="italic">C</tspan></text>
+    <text x="1066" y="140">CLI Wall (s)</text>
+    <text x="1224" y="140">API / 30</text>
+    <text x="1396" y="140" text-anchor="end">JSON</text>
+  </g>
+  <line x1="692" y1="147" x2="1396" y2="147" stroke="#CBD5E1" stroke-width="1"/>
+
+  <!-- Reference vertical guides across the 12 rows (y=150..682) -->
+  <!-- Col 2: C in [0,1], x0=916, w=124 => 0.30 at 953.2, 0.50 at 978.0 -->
+  <line x1="916" y1="150" x2="916" y2="682" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="953.2" y1="150" x2="953.2" y2="682" stroke="#1D6F8A" stroke-opacity="0.34" stroke-width="1" stroke-dasharray="3 2.5"/>
+  <line x1="978.0" y1="150" x2="978.0" y2="682" stroke="#C83E2B" stroke-opacity="0.36" stroke-width="1" stroke-dasharray="3 2.5"/>
+  <text x="953.2" y="695" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="8.4" fill="#1D6F8A">0.30</text>
+  <text x="978.0" y="695" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="8.4" fill="#C83E2B">0.50</text>
+  <text x="1040" y="695" text-anchor="end" font-family="Georgia, Times New Roman, serif" font-size="8.4" fill="#64748B">1.0</text>
+
+  <!-- Col 3: Wall Time 0–50 s, x0=1066, w=110 (2.2 px/s) => median 24.6 s at 1120.1 -->
+  <line x1="1066" y1="150" x2="1066" y2="682" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="1120.1" y1="150" x2="1120.1" y2="682" stroke="#182026" stroke-opacity="0.38" stroke-width="1" stroke-dasharray="3 2.5"/>
+  <line x1="1176" y1="150" x2="1176" y2="682" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="2 2"/>
+  <text x="1120.1" y="695" text-anchor="middle" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="8.4" font-weight="600" fill="#182026">med 24.6 s</text>
+  <text x="1176" y="695" text-anchor="middle" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="8.2" fill="#64748B">50 s</text>
+
+  <!-- Col 4: API calls 0–30, x0=1224, w=78 (2.6 px/call) => cap 30 at 1302 -->
+  <line x1="1224" y1="150" x2="1224" y2="682" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="1302" y1="150" x2="1302" y2="682" stroke="#C83E2B" stroke-width="1.2" stroke-dasharray="3 2.5"/>
+  <text x="1302" y="695" text-anchor="middle" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#C83E2B">cap 30</text>
+  <text x="1396" y="695" text-anchor="end" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="8.4" fill="#64748B">≤ 4,096 B</text>
+
+  <!-- ===== 12 ARCHETYPE ROWS (y = 152 + 44*i, height 44px) ===== -->
+
+  <!-- Row 1: Case 1 · Organic Launch | A | 0.232 | k=1 | 28.7 s | 17 | 3,827 B -->
+  <g transform="translate(0, 152)">
+    <rect x="692" y="8" width="22" height="22" rx="2.8" fill="#1D6F8A"/>
+    <text x="703" y="23" text-anchor="middle" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">A</text>
+    <text x="722" y="17" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="10.4" font-weight="700" fill="#182026">Case 1 · Organic Launch</text>
+    <text x="722" y="29" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="8.5" fill="#52606D">k = 1 · launch damped · Pass</text>
+    <rect x="916" y="14.5" width="28.8" height="9" rx="1.5" fill="#1D6F8A"/>
+    <text x="950" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#1D6F8A" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">0.232</text>
+    <rect x="1066" y="14.5" width="63.1" height="9" rx="1.5" fill="#1D6F8A" fill-opacity="0.72"/>
+    <text x="1134" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#182026" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">28.7 s</text>
+    <rect x="1224" y="14.5" width="44.2" height="9" rx="1.5" fill="#334155" fill-opacity="0.72"/>
+    <text x="1273" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#182026">17</text>
+    <text x="1396" y="22.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#3E4C59">3,827 B</text>
+  </g>
+  <line x1="692" y1="194" x2="1396" y2="194" stroke="#F1F5F9" stroke-width="1"/>
+
+  <!-- Row 2: Case 2 · Multi-Family Anomaly | D | 0.634 | k=3 | 18.6 s | 13 | 4,085 B -->
+  <g transform="translate(0, 196)">
+    <rect x="692" y="8" width="22" height="22" rx="2.8" fill="#C83E2B"/>
+    <text x="703" y="23" text-anchor="middle" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">D</text>
+    <text x="722" y="17" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="10.4" font-weight="700" fill="#182026">Case 2 · Multi-Family Anomaly</text>
+    <text x="722" y="29" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="8.5" fill="#52606D">k = 3 · corroborated · Pass</text>
+    <rect x="916" y="14.5" width="78.6" height="9" rx="1.5" fill="#C83E2B"/>
+    <text x="1000" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#C83E2B" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">0.634</text>
+    <rect x="1066" y="14.5" width="40.9" height="9" rx="1.5" fill="#1D6F8A" fill-opacity="0.72"/>
+    <text x="1112" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#182026" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">18.6 s</text>
+    <rect x="1224" y="14.5" width="33.8" height="9" rx="1.5" fill="#334155" fill-opacity="0.72"/>
+    <text x="1263" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#182026">13</text>
+    <text x="1396" y="22.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#3E4C59">4,085 B</text>
+  </g>
+  <line x1="692" y1="238" x2="1396" y2="238" stroke="#F1F5F9" stroke-width="1"/>
+
+  <!-- Row 3: Case 3 · Dual-Family Anomaly | C | 0.451 | k=2 | 25.2 s | 13 | 3,979 B -->
+  <g transform="translate(0, 240)">
+    <rect x="692" y="8" width="22" height="22" rx="2.8" fill="#C97A16"/>
+    <text x="703" y="23" text-anchor="middle" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">C</text>
+    <text x="722" y="17" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="10.4" font-weight="700" fill="#182026">Case 3 · Dual-Family Anomaly</text>
+    <text x="722" y="29" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="8.5" fill="#52606D">k = 2 · mixed baseline · Pass</text>
+    <rect x="916" y="14.5" width="55.9" height="9" rx="1.5" fill="#C97A16"/>
+    <text x="977" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#C97A16" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">0.451</text>
+    <rect x="1066" y="14.5" width="55.4" height="9" rx="1.5" fill="#1D6F8A" fill-opacity="0.72"/>
+    <text x="1126" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#182026" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">25.2 s</text>
+    <rect x="1224" y="14.5" width="33.8" height="9" rx="1.5" fill="#334155" fill-opacity="0.72"/>
+    <text x="1263" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#182026">13</text>
+    <text x="1396" y="22.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#3E4C59">3,979 B</text>
+  </g>
+  <line x1="692" y1="282" x2="1396" y2="282" stroke="#F1F5F9" stroke-width="1"/>
+
+  <!-- Row 4: Case 4 · High-Activity Tool | A | 0.174 | k=1 | 34.1 s | 13 | 4,030 B -->
+  <g transform="translate(0, 284)">
+    <rect x="692" y="8" width="22" height="22" rx="2.8" fill="#1D6F8A"/>
+    <text x="703" y="23" text-anchor="middle" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">A</text>
+    <text x="722" y="17" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="10.4" font-weight="700" fill="#182026">Case 4 · High-Activity Tool</text>
+    <text x="722" y="29" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="8.5" fill="#52606D">k = 1 · clean actors &amp; package · Pass</text>
+    <rect x="916" y="14.5" width="21.6" height="9" rx="1.5" fill="#1D6F8A"/>
+    <text x="943" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#1D6F8A" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">0.174</text>
+    <rect x="1066" y="14.5" width="75.0" height="9" rx="1.5" fill="#1D6F8A" fill-opacity="0.72"/>
+    <text x="1146" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#182026" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">34.1 s</text>
+    <rect x="1224" y="14.5" width="33.8" height="9" rx="1.5" fill="#334155" fill-opacity="0.72"/>
+    <text x="1263" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#182026">13</text>
+    <text x="1396" y="22.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#3E4C59">4,030 B</text>
+  </g>
+  <line x1="692" y1="326" x2="1396" y2="326" stroke="#F1F5F9" stroke-width="1"/>
+
+  <!-- Row 5: Case 5 · Curated Index | A | 0.011 | k=0 | 28.0 s | 11 | 3,462 B -->
+  <g transform="translate(0, 328)">
+    <rect x="692" y="8" width="22" height="22" rx="2.8" fill="#1D6F8A"/>
+    <text x="703" y="23" text-anchor="middle" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">A</text>
+    <text x="722" y="17" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="10.4" font-weight="700" fill="#182026">Case 5 · Curated Index</text>
+    <text x="722" y="29" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="8.5" fill="#52606D">k = 0 · archetype exempt · Pass</text>
+    <rect x="916" y="14.5" width="2.2" height="9" rx="1" fill="#1D6F8A"/>
+    <text x="924" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#1D6F8A" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">0.011</text>
+    <rect x="1066" y="14.5" width="61.6" height="9" rx="1.5" fill="#1D6F8A" fill-opacity="0.72"/>
+    <text x="1133" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#182026" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">28.0 s</text>
+    <rect x="1224" y="14.5" width="28.6" height="9" rx="1.5" fill="#334155" fill-opacity="0.72"/>
+    <text x="1258" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#182026">11</text>
+    <text x="1396" y="22.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#3E4C59">3,462 B</text>
+  </g>
+  <line x1="692" y1="370" x2="1396" y2="370" stroke="#F1F5F9" stroke-width="1"/>
+
+  <!-- Row 6: Case 6 · Low-Sample Abstention | U | abstain (0.000) | k=0 | 8.2 s | 12 | 3,396 B -->
+  <g transform="translate(0, 372)">
+    <rect x="692" y="8" width="22" height="22" rx="2.8" fill="#F1F5F9" stroke="#64748B" stroke-width="1.2"/>
+    <text x="703" y="23" text-anchor="middle" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#3E4C59">U</text>
+    <text x="722" y="17" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="10.4" font-weight="700" fill="#182026">Case 6 · Low-Sample Abstention</text>
+    <text x="722" y="29" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="8.5" fill="#52606D">k = 0 · sample gate abstains · Pass</text>
+    <circle cx="919" cy="19" r="3.6" fill="#FFFFFF" stroke="#64748B" stroke-width="1.4"/>
+    <text x="928" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="8.8" font-style="italic" fill="#64748B" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">abstain</text>
+    <rect x="1066" y="14.5" width="18.0" height="9" rx="1.5" fill="#1D6F8A" fill-opacity="0.72"/>
+    <text x="1089" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#182026" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">8.2 s</text>
+    <rect x="1224" y="14.5" width="31.2" height="9" rx="1.5" fill="#334155" fill-opacity="0.72"/>
+    <text x="1260" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#182026">12</text>
+    <text x="1396" y="22.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#3E4C59">3,396 B</text>
+  </g>
+  <!-- Subtle separator between cohort 1–6 and lean-fallback cohort 7–12 -->
+  <line x1="692" y1="414" x2="1396" y2="414" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3 2.5"/>
+
+  <!-- Row 7: Case 7 · Viral Spec Repo | A | 0.149 | k=2 | 24.0 s | 11 | 3,485 B -->
+  <g transform="translate(0, 416)">
+    <rect x="692" y="8" width="22" height="22" rx="2.8" fill="#1D6F8A"/>
+    <text x="703" y="23" text-anchor="middle" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">A</text>
+    <text x="722" y="17" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="10.4" font-weight="700" fill="#182026">Case 7 · Viral Spec Repo</text>
+    <text x="722" y="29" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="8.5" fill="#52606D">k = 2 · catalyst exempt · Pass</text>
+    <rect x="916" y="14.5" width="18.5" height="9" rx="1.5" fill="#1D6F8A"/>
+    <text x="940" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#1D6F8A" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">0.149</text>
+    <rect x="1066" y="14.5" width="52.8" height="9" rx="1.5" fill="#1D6F8A" fill-opacity="0.72"/>
+    <text x="1124" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#182026" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">24.0 s</text>
+    <rect x="1224" y="14.5" width="28.6" height="9" rx="1.5" fill="#334155" fill-opacity="0.72"/>
+    <text x="1258" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#182026">11</text>
+    <text x="1396" y="22.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#3E4C59">3,485 B</text>
+  </g>
+  <line x1="692" y1="458" x2="1396" y2="458" stroke="#F1F5F9" stroke-width="1"/>
+
+  <!-- Row 8: Case 8 · Active Dev Tool | A | 0.074 | k=1 | 45.6 s | 13 | 3,847 B -->
+  <g transform="translate(0, 460)">
+    <rect x="692" y="8" width="22" height="22" rx="2.8" fill="#1D6F8A"/>
+    <text x="703" y="23" text-anchor="middle" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">A</text>
+    <text x="722" y="17" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="10.4" font-weight="700" fill="#182026">Case 8 · Active Dev Tool</text>
+    <text x="722" y="29" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="8.5" fill="#52606D">k = 1 · release &amp; clean actors · Pass</text>
+    <rect x="916" y="14.5" width="9.2" height="9" rx="1.5" fill="#1D6F8A"/>
+    <text x="931" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#1D6F8A" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">0.074</text>
+    <rect x="1066" y="14.5" width="100.3" height="9" rx="1.5" fill="#1D6F8A" fill-opacity="0.72"/>
+    <text x="1171" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#182026" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">45.6 s</text>
+    <rect x="1224" y="14.5" width="33.8" height="9" rx="1.5" fill="#334155" fill-opacity="0.72"/>
+    <text x="1263" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#182026">13</text>
+    <text x="1396" y="22.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#3E4C59">3,847 B</text>
+  </g>
+  <line x1="692" y1="502" x2="1396" y2="502" stroke="#F1F5F9" stroke-width="1"/>
+
+  <!-- Row 9: Case 9 · Large Agent Runtime | A | 0.134 | k=0 | 39.5 s | 14 | 4,034 B -->
+  <g transform="translate(0, 504)">
+    <rect x="692" y="8" width="22" height="22" rx="2.8" fill="#1D6F8A"/>
+    <text x="703" y="23" text-anchor="middle" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">A</text>
+    <text x="722" y="17" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="10.4" font-weight="700" fill="#182026">Case 9 · Large Agent Runtime</text>
+    <text x="722" y="29" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="8.5" fill="#52606D">k = 0 · lean GraphQL fallback · Pass</text>
+    <rect x="916" y="14.5" width="16.6" height="9" rx="1.5" fill="#1D6F8A"/>
+    <text x="938" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#1D6F8A" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">0.134</text>
+    <rect x="1066" y="14.5" width="86.9" height="9" rx="1.5" fill="#1D6F8A" fill-opacity="0.72"/>
+    <text x="1158" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#182026" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">39.5 s</text>
+    <rect x="1224" y="14.5" width="36.4" height="9" rx="1.5" fill="#334155" fill-opacity="0.72"/>
+    <text x="1265" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#182026">14</text>
+    <text x="1396" y="22.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#3E4C59">4,034 B</text>
+  </g>
+  <line x1="692" y1="546" x2="1396" y2="546" stroke="#F1F5F9" stroke-width="1"/>
+
+  <!-- Row 10: Case 10 · Coupling-Deficit Surge | D | 0.574 | k=2 | 13.1 s | 11 | 3,962 B -->
+  <g transform="translate(0, 548)">
+    <rect x="692" y="8" width="22" height="22" rx="2.8" fill="#C83E2B"/>
+    <text x="703" y="23" text-anchor="middle" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">D</text>
+    <text x="722" y="17" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="10.4" font-weight="700" fill="#182026">Case 10 · Coupling-Deficit Surge</text>
+    <text x="722" y="29" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="8.5" fill="#52606D">k = 2 · wave isolated · Pass</text>
+    <rect x="916" y="14.5" width="71.2" height="9" rx="1.5" fill="#C83E2B"/>
+    <text x="992" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#C83E2B" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">0.574</text>
+    <rect x="1066" y="14.5" width="28.8" height="9" rx="1.5" fill="#1D6F8A" fill-opacity="0.72"/>
+    <text x="1100" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#182026" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">13.1 s</text>
+    <rect x="1224" y="14.5" width="28.6" height="9" rx="1.5" fill="#334155" fill-opacity="0.72"/>
+    <text x="1258" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#182026">11</text>
+    <text x="1396" y="22.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#3E4C59">3,962 B</text>
+  </g>
+  <line x1="692" y1="590" x2="1396" y2="590" stroke="#F1F5F9" stroke-width="1"/>
+
+  <!-- Row 11: Case 11 · Lockstep Co-Star Spike | D | 0.579 | k=2 | 18.5 s | 11 | 3,553 B -->
+  <g transform="translate(0, 592)">
+    <rect x="692" y="8" width="22" height="22" rx="2.8" fill="#C83E2B"/>
+    <text x="703" y="23" text-anchor="middle" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">D</text>
+    <text x="722" y="17" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="10.4" font-weight="700" fill="#182026">Case 11 · Lockstep Co-Star Spike</text>
+    <text x="722" y="29" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="8.5" fill="#52606D">k = 2 · 2-core wave isolated · Pass</text>
+    <rect x="916" y="14.5" width="71.8" height="9" rx="1.5" fill="#C83E2B"/>
+    <text x="993" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#C83E2B" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">0.579</text>
+    <rect x="1066" y="14.5" width="40.7" height="9" rx="1.5" fill="#1D6F8A" fill-opacity="0.72"/>
+    <text x="1112" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#182026" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">18.5 s</text>
+    <rect x="1224" y="14.5" width="28.6" height="9" rx="1.5" fill="#334155" fill-opacity="0.72"/>
+    <text x="1258" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#182026">11</text>
+    <text x="1396" y="22.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#3E4C59">3,553 B</text>
+  </g>
+  <line x1="692" y1="634" x2="1396" y2="634" stroke="#F1F5F9" stroke-width="1"/>
+
+  <!-- Row 12: Case 12 · Historical Mixed Signal | C | 0.436 | k=2 | 18.5 s | 13 | 3,919 B -->
+  <g transform="translate(0, 636)">
+    <rect x="692" y="8" width="22" height="22" rx="2.8" fill="#C97A16"/>
+    <text x="703" y="23" text-anchor="middle" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">C</text>
+    <text x="722" y="17" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="10.4" font-weight="700" fill="#182026">Case 12 · Historical Mixed Signal</text>
+    <text x="722" y="29" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="8.5" fill="#52606D">k = 2 · package &amp; coupling · Pass</text>
+    <rect x="916" y="14.5" width="54.1" height="9" rx="1.5" fill="#C97A16"/>
+    <text x="975" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#C97A16" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">0.436</text>
+    <rect x="1066" y="14.5" width="40.7" height="9" rx="1.5" fill="#1D6F8A" fill-opacity="0.72"/>
+    <text x="1112" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#182026" stroke="#FFFFFF" stroke-width="3.5" paint-order="stroke">18.5 s</text>
+    <rect x="1224" y="14.5" width="33.8" height="9" rx="1.5" fill="#334155" fill-opacity="0.72"/>
+    <text x="1263" y="22.5" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9" fill="#182026">13</text>
+    <text x="1396" y="22.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#3E4C59">3,919 B</text>
+  </g>
+
+  <!-- Panel B bottom summary strip -->
+  <line x1="692" y1="710" x2="1396" y2="710" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="692" y="732" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="10.0" fill="#3E4C59">
+    <tspan font-weight="700" fill="#182026">Aggregate (12 cold-cache runs):</tspan>
+    Wall <tspan font-weight="700" fill="#1D6F8A">8.2–45.6 s</tspan> (med 24.6 s) · API <tspan font-weight="700" fill="#182026">11–17 / 30</tspan> (mean 12.7) · JSON <tspan font-weight="700" fill="#182026">3,396–4,085 B</tspan> (~0.9–1.1k tok)
+  </text>
+  <text x="692" y="749" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="9.4" fill="#52606D">
+    Exit code 0 on 12/12 runs · Static safety 12/12 Pass · Coverage 100% · Zero GraphQL errors with lean fallback (Cases 7–12).
+  </text>
+
+  <!-- ===== FOOTER ===== -->
+  <line x1="44" y1="772" x2="1396" y2="772" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="44" y="796" font-family="Helvetica Neue, Inter, Arial, sans-serif" font-size="10.0" fill="#52606D">
+    <tspan font-weight="700" fill="#182026">Scope &amp; provenance:</tspan>
+    Single-environment cold-cache runs · zero repo names, handles, or star counts. A subset of anomaly cases comes from public StarScout data (flags matched in 11–17 API calls, no BigQuery).
+  </text>
+</svg>

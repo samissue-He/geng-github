@@ -1,0 +1,44 @@
+{
+  "description": "Synthetic PyPI pypistats without_mirrors payload with release-day spike and mirror floor.",
+  "package_name": "synth-demo-tool",
+  "release_dates": ["2026-06-10"],
+  "pypistats_payload": {
+    "package": "synth-demo-tool",
+    "type": "overall_downloads",
+    "data": [
+      {"category": "with_mirrors", "date": "2026-06-01", "downloads": 9500},
+      {"category": "without_mirrors", "date": "2026-06-01", "downloads": 400},
+      {"category": "without_mirrors", "date": "2026-06-02", "downloads": 420},
+      {"category": "without_mirrors", "date": "2026-06-03", "downloads": 395},
+      {"category": "without_mirrors", "date": "2026-06-04", "downloads": 410},
+      {"category": "without_mirrors", "date": "2026-06-05", "downloads": 390},
+      {"category": "without_mirrors", "date": "2026-06-06", "downloads": 250},
+      {"category": "without_mirrors", "date": "2026-06-07", "downloads": 245},
+      {"category": "without_mirrors", "date": "2026-06-08", "downloads": 415},
+      {"category": "without_mirrors", "date": "2026-06-09", "downloads": 405},
+      {"category": "without_mirrors", "date": "2026-06-10", "downloads": 9000},
+      {"category": "without_mirrors", "date": "2026-06-11", "downloads": 6500},
+      {"category": "without_mirrors", "date": "2026-06-12", "downloads": 4200},
+      {"category": "without_mirrors", "date": "2026-06-13", "downloads": 260},
+      {"category": "without_mirrors", "date": "2026-06-14", "downloads": 255},
+      {"category": "without_mirrors", "date": "2026-06-15", "downloads": 410},
+      {"category": "without_mirrors", "date": "2026-06-16", "downloads": 400},
+      {"category": "without_mirrors", "date": "2026-06-17", "downloads": 425},
+      {"category": "without_mirrors", "date": "2026-06-18", "downloads": 408},
+      {"category": "without_mirrors", "date": "2026-06-19", "downloads": 392},
+      {"category": "without_mirrors", "date": "2026-06-20", "downloads": 248},
+      {"category": "without_mirrors", "date": "2026-06-21", "downloads": 252}
+    ]
+  },
+  "pypi_metadata_payload": {
+    "releases": {
+      "0.1.0": [
+        {"upload_time_iso_8601": "2026-05-01T12:00:00Z"},
+        {"upload_time_iso_8601": "2026-05-02T08:00:00Z"}
+      ],
+      "0.2.0": [
+        {"upload_time_iso_8601": "2026-06-10T09:15:00Z"}
+      ]
+    }
+  }
+}

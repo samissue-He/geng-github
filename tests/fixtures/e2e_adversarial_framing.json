@@ -1,0 +1,1086 @@
+{
+  "repo": "example-dev/demo-tool",
+  "fetched_at": "2026-12-23T00:00:00Z",
+  "mode": "skill-vetting",
+  "stars_total": 2916,
+  "forks_count": 35,
+  "subscribers_count": 18,
+  "created_at": "2026-07-01T00:00:00Z",
+  "pushed_at": "2026-12-22T18:00:00Z",
+  "description": "Synthetic tool with real baseline and concentrated external burst.",
+  "topics": [
+    "developer-tools",
+    "testing"
+  ],
+  "file_paths": [
+    "README.md",
+    "pyproject.toml",
+    "src/demo_tool.py",
+    "tests/test_demo_tool.py"
+  ],
+  "daily_stars": [
+    {
+      "date": "2026-11-23",
+      "count": 6
+    },
+    {
+      "date": "2026-11-24",
+      "count": 18
+    },
+    {
+      "date": "2026-11-25",
+      "count": 9
+    },
+    {
+      "date": "2026-11-26",
+      "count": 22
+    },
+    {
+      "date": "2026-11-27",
+      "count": 11
+    },
+    {
+      "date": "2026-11-28",
+      "count": 14
+    },
+    {
+      "date": "2026-11-29",
+      "count": 7
+    },
+    {
+      "date": "2026-11-30",
+      "count": 24
+    },
+    {
+      "date": "2026-12-01",
+      "count": 10
+    },
+    {
+      "date": "2026-12-02",
+      "count": 15
+    },
+    {
+      "date": "2026-12-03",
+      "count": 8
+    },
+    {
+      "date": "2026-12-04",
+      "count": 21
+    },
+    {
+      "date": "2026-12-05",
+      "count": 12
+    },
+    {
+      "date": "2026-12-06",
+      "count": 16
+    },
+    {
+      "date": "2026-12-07",
+      "count": 5
+    },
+    {
+      "date": "2026-12-08",
+      "count": 25
+    },
+    {
+      "date": "2026-12-09",
+      "count": 13
+    },
+    {
+      "date": "2026-12-10",
+      "count": 9
+    },
+    {
+      "date": "2026-12-11",
+      "count": 19
+    },
+    {
+      "date": "2026-12-12",
+      "count": 14
+    },
+    {
+      "date": "2026-12-13",
+      "count": 11
+    },
+    {
+      "date": "2026-12-14",
+      "count": 20
+    },
+    {
+      "date": "2026-12-15",
+      "count": 8
+    },
+    {
+      "date": "2026-12-16",
+      "count": 17
+    },
+    {
+      "date": "2026-12-17",
+      "count": 12
+    },
+    {
+      "date": "2026-12-18",
+      "count": 23
+    },
+    {
+      "date": "2026-12-19",
+      "count": 6
+    },
+    {
+      "date": "2026-12-20",
+      "count": 1263
+    },
+    {
+      "date": "2026-12-21",
+      "count": 1263
+    },
+    {
+      "date": "2026-12-22",
+      "count": 15
+    }
+  ],
+  "star_timestamps": [
+    "2026-12-20T02:00:00Z",
+    "2026-12-20T02:01:30Z",
+    "2026-12-20T02:03:00Z",
+    "2026-12-20T02:04:30Z",
+    "2026-12-20T02:06:00Z",
+    "2026-12-20T02:07:30Z",
+    "2026-12-20T02:09:00Z",
+    "2026-12-20T02:10:30Z",
+    "2026-12-20T02:12:00Z",
+    "2026-12-20T02:13:30Z",
+    "2026-12-20T02:15:00Z",
+    "2026-12-20T02:16:30Z",
+    "2026-12-20T02:18:00Z",
+    "2026-12-20T02:19:30Z",
+    "2026-12-20T02:21:00Z",
+    "2026-12-20T02:22:30Z",
+    "2026-12-20T02:24:00Z",
+    "2026-12-20T02:25:30Z",
+    "2026-12-20T02:27:00Z",
+    "2026-12-20T02:28:30Z",
+    "2026-12-20T02:30:00Z",
+    "2026-12-20T02:31:30Z",
+    "2026-12-20T02:33:00Z",
+    "2026-12-20T02:34:30Z",
+    "2026-12-20T02:36:00Z",
+    "2026-12-20T02:37:30Z",
+    "2026-12-20T02:39:00Z",
+    "2026-12-20T02:40:30Z",
+    "2026-12-20T02:42:00Z",
+    "2026-12-20T02:43:30Z"
+  ],
+  "timestamps_from_archive_only": false,
+  "actors": [
+    {
+      "actor_id": "pool-acct-00",
+      "created_at": "2026-12-01T08:00:00Z",
+      "public_repos": 5,
+      "original_repos": 0,
+      "contributions_total": 6,
+      "is_deleted": false,
+      "starred_at": "2026-12-20T02:00:00Z",
+      "starred_repos": [
+        "bot-pool-alpha/anchor-a",
+        "bot-pool-beta/anchor-b",
+        "bot-pool-gamma/anchor-c",
+        "bot-pool-delta/anchor-d",
+        "bot-pool-epsilon/anchor-e",
+        "bot-pool-zeta/anchor-f"
+      ],
+      "starred_topics": {
+        "bot-pool-alpha/anchor-a": [
+          "topic-web"
+        ],
+        "bot-pool-beta/anchor-b": [
+          "topic-ai"
+        ],
+        "bot-pool-gamma/anchor-c": [
+          "topic-cli"
+        ],
+        "bot-pool-delta/anchor-d": [
+          "topic-db"
+        ],
+        "bot-pool-epsilon/anchor-e": [
+          "topic-net"
+        ],
+        "bot-pool-zeta/anchor-f": [
+          "topic-ops"
+        ]
+      }
+    },
+    {
+      "actor_id": "pool-acct-01",
+      "created_at": "2026-12-02T08:00:00Z",
+      "public_repos": 5,
+      "original_repos": 0,
+      "contributions_total": 6,
+      "is_deleted": false,
+      "starred_at": "2026-12-20T02:04:00Z",
+      "starred_repos": [
+        "bot-pool-alpha/anchor-a",
+        "bot-pool-beta/anchor-b",
+        "bot-pool-gamma/anchor-c",
+        "bot-pool-delta/anchor-d",
+        "bot-pool-epsilon/anchor-e",
+        "bot-pool-zeta/anchor-f"
+      ],
+      "starred_topics": {
+        "bot-pool-alpha/anchor-a": [
+          "topic-web"
+        ],
+        "bot-pool-beta/anchor-b": [
+          "topic-ai"
+        ],
+        "bot-pool-gamma/anchor-c": [
+          "topic-cli"
+        ],
+        "bot-pool-delta/anchor-d": [
+          "topic-db"
+        ],
+        "bot-pool-epsilon/anchor-e": [
+          "topic-net"
+        ],
+        "bot-pool-zeta/anchor-f": [
+          "topic-ops"
+        ]
+      }
+    },
+    {
+      "actor_id": "pool-acct-02",
+      "created_at": "2026-12-03T08:00:00Z",
+      "public_repos": 5,
+      "original_repos": 0,
+      "contributions_total": 6,
+      "is_deleted": false,
+      "starred_at": "2026-12-20T02:08:00Z",
+      "starred_repos": [
+        "bot-pool-alpha/anchor-a",
+        "bot-pool-beta/anchor-b",
+        "bot-pool-gamma/anchor-c",
+        "bot-pool-delta/anchor-d",
+        "bot-pool-epsilon/anchor-e",
+        "bot-pool-zeta/anchor-f"
+      ],
+      "starred_topics": {
+        "bot-pool-alpha/anchor-a": [
+          "topic-web"
+        ],
+        "bot-pool-beta/anchor-b": [
+          "topic-ai"
+        ],
+        "bot-pool-gamma/anchor-c": [
+          "topic-cli"
+        ],
+        "bot-pool-delta/anchor-d": [
+          "topic-db"
+        ],
+        "bot-pool-epsilon/anchor-e": [
+          "topic-net"
+        ],
+        "bot-pool-zeta/anchor-f": [
+          "topic-ops"
+        ]
+      }
+    },
+    {
+      "actor_id": "pool-acct-03",
+      "created_at": "2026-12-01T08:00:00Z",
+      "public_repos": 5,
+      "original_repos": 0,
+      "contributions_total": 6,
+      "is_deleted": false,
+      "starred_at": "2026-12-20T02:12:00Z",
+      "starred_repos": [
+        "bot-pool-alpha/anchor-a",
+        "bot-pool-beta/anchor-b",
+        "bot-pool-gamma/anchor-c",
+        "bot-pool-delta/anchor-d",
+        "bot-pool-epsilon/anchor-e",
+        "bot-pool-zeta/anchor-f"
+      ],
+      "starred_topics": {
+        "bot-pool-alpha/anchor-a": [
+          "topic-web"
+        ],
+        "bot-pool-beta/anchor-b": [
+          "topic-ai"
+        ],
+        "bot-pool-gamma/anchor-c": [
+          "topic-cli"
+        ],
+        "bot-pool-delta/anchor-d": [
+          "topic-db"
+        ],
+        "bot-pool-epsilon/anchor-e": [
+          "topic-net"
+        ],
+        "bot-pool-zeta/anchor-f": [
+          "topic-ops"
+        ]
+      }
+    },
+    {
+      "actor_id": "pool-acct-04",
+      "created_at": "2026-12-02T08:00:00Z",
+      "public_repos": 5,
+      "original_repos": 0,
+      "contributions_total": 6,
+      "is_deleted": false,
+      "starred_at": "2026-12-20T02:16:00Z",
+      "starred_repos": [
+        "bot-pool-alpha/anchor-a",
+        "bot-pool-beta/anchor-b",
+        "bot-pool-gamma/anchor-c",
+        "bot-pool-delta/anchor-d",
+        "bot-pool-epsilon/anchor-e",
+        "bot-pool-zeta/anchor-f"
+      ],
+      "starred_topics": {
+        "bot-pool-alpha/anchor-a": [
+          "topic-web"
+        ],
+        "bot-pool-beta/anchor-b": [
+          "topic-ai"
+        ],
+        "bot-pool-gamma/anchor-c": [
+          "topic-cli"
+        ],
+        "bot-pool-delta/anchor-d": [
+          "topic-db"
+        ],
+        "bot-pool-epsilon/anchor-e": [
+          "topic-net"
+        ],
+        "bot-pool-zeta/anchor-f": [
+          "topic-ops"
+        ]
+      }
+    },
+    {
+      "actor_id": "pool-acct-05",
+      "created_at": "2026-12-03T08:00:00Z",
+      "public_repos": 5,
+      "original_repos": 0,
+      "contributions_total": 6,
+      "is_deleted": false,
+      "starred_at": "2026-12-20T02:20:00Z",
+      "starred_repos": [
+        "bot-pool-alpha/anchor-a",
+        "bot-pool-beta/anchor-b",
+        "bot-pool-gamma/anchor-c",
+        "bot-pool-delta/anchor-d",
+        "bot-pool-epsilon/anchor-e",
+        "bot-pool-zeta/anchor-f"
+      ],
+      "starred_topics": {
+        "bot-pool-alpha/anchor-a": [
+          "topic-web"
+        ],
+        "bot-pool-beta/anchor-b": [
+          "topic-ai"
+        ],
+        "bot-pool-gamma/anchor-c": [
+          "topic-cli"
+        ],
+        "bot-pool-delta/anchor-d": [
+          "topic-db"
+        ],
+        "bot-pool-epsilon/anchor-e": [
+          "topic-net"
+        ],
+        "bot-pool-zeta/anchor-f": [
+          "topic-ops"
+        ]
+      }
+    },
+    {
+      "actor_id": "pool-acct-06",
+      "created_at": "2026-12-01T08:00:00Z",
+      "public_repos": 5,
+      "original_repos": 0,
+      "contributions_total": 6,
+      "is_deleted": false,
+      "starred_at": "2026-12-20T02:24:00Z",
+      "starred_repos": [
+        "bot-pool-alpha/anchor-a",
+        "bot-pool-beta/anchor-b",
+        "bot-pool-gamma/anchor-c",
+        "bot-pool-delta/anchor-d",
+        "bot-pool-epsilon/anchor-e",
+        "bot-pool-zeta/anchor-f"
+      ],
+      "starred_topics": {
+        "bot-pool-alpha/anchor-a": [
+          "topic-web"
+        ],
+        "bot-pool-beta/anchor-b": [
+          "topic-ai"
+        ],
+        "bot-pool-gamma/anchor-c": [
+          "topic-cli"
+        ],
+        "bot-pool-delta/anchor-d": [
+          "topic-db"
+        ],
+        "bot-pool-epsilon/anchor-e": [
+          "topic-net"
+        ],
+        "bot-pool-zeta/anchor-f": [
+          "topic-ops"
+        ]
+      }
+    },
+    {
+      "actor_id": "pool-acct-07",
+      "created_at": "2026-12-02T08:00:00Z",
+      "public_repos": 5,
+      "original_repos": 0,
+      "contributions_total": 6,
+      "is_deleted": false,
+      "starred_at": "2026-12-20T02:28:00Z",
+      "starred_repos": [
+        "bot-pool-alpha/anchor-a",
+        "bot-pool-beta/anchor-b",
+        "bot-pool-gamma/anchor-c",
+        "bot-pool-delta/anchor-d",
+        "bot-pool-epsilon/anchor-e",
+        "bot-pool-zeta/anchor-f"
+      ],
+      "starred_topics": {
+        "bot-pool-alpha/anchor-a": [
+          "topic-web"
+        ],
+        "bot-pool-beta/anchor-b": [
+          "topic-ai"
+        ],
+        "bot-pool-gamma/anchor-c": [
+          "topic-cli"
+        ],
+        "bot-pool-delta/anchor-d": [
+          "topic-db"
+        ],
+        "bot-pool-epsilon/anchor-e": [
+          "topic-net"
+        ],
+        "bot-pool-zeta/anchor-f": [
+          "topic-ops"
+        ]
+      }
+    },
+    {
+      "actor_id": "pool-acct-08",
+      "created_at": "2026-12-03T08:00:00Z",
+      "public_repos": 5,
+      "original_repos": 0,
+      "contributions_total": 6,
+      "is_deleted": false,
+      "starred_at": "2026-12-20T02:32:00Z",
+      "starred_repos": [
+        "bot-pool-alpha/anchor-a",
+        "bot-pool-beta/anchor-b",
+        "bot-pool-gamma/anchor-c",
+        "bot-pool-delta/anchor-d",
+        "bot-pool-epsilon/anchor-e",
+        "bot-pool-zeta/anchor-f"
+      ],
+      "starred_topics": {
+        "bot-pool-alpha/anchor-a": [
+          "topic-web"
+        ],
+        "bot-pool-beta/anchor-b": [
+          "topic-ai"
+        ],
+        "bot-pool-gamma/anchor-c": [
+          "topic-cli"
+        ],
+        "bot-pool-delta/anchor-d": [
+          "topic-db"
+        ],
+        "bot-pool-epsilon/anchor-e": [
+          "topic-net"
+        ],
+        "bot-pool-zeta/anchor-f": [
+          "topic-ops"
+        ]
+      }
+    },
+    {
+      "actor_id": "pool-acct-09",
+      "created_at": "2026-12-01T08:00:00Z",
+      "public_repos": 5,
+      "original_repos": 0,
+      "contributions_total": 6,
+      "is_deleted": false,
+      "starred_at": "2026-12-20T02:36:00Z",
+      "starred_repos": [
+        "bot-pool-alpha/anchor-a",
+        "bot-pool-beta/anchor-b",
+        "bot-pool-gamma/anchor-c",
+        "bot-pool-delta/anchor-d",
+        "bot-pool-epsilon/anchor-e",
+        "bot-pool-zeta/anchor-f"
+      ],
+      "starred_topics": {
+        "bot-pool-alpha/anchor-a": [
+          "topic-web"
+        ],
+        "bot-pool-beta/anchor-b": [
+          "topic-ai"
+        ],
+        "bot-pool-gamma/anchor-c": [
+          "topic-cli"
+        ],
+        "bot-pool-delta/anchor-d": [
+          "topic-db"
+        ],
+        "bot-pool-epsilon/anchor-e": [
+          "topic-net"
+        ],
+        "bot-pool-zeta/anchor-f": [
+          "topic-ops"
+        ]
+      }
+    },
+    {
+      "actor_id": "pool-acct-10",
+      "created_at": "2026-12-02T08:00:00Z",
+      "public_repos": 5,
+      "original_repos": 0,
+      "contributions_total": 6,
+      "is_deleted": false,
+      "starred_at": "2026-12-20T02:40:00Z",
+      "starred_repos": [
+        "bot-pool-alpha/anchor-a",
+        "bot-pool-beta/anchor-b",
+        "bot-pool-gamma/anchor-c",
+        "bot-pool-delta/anchor-d",
+        "bot-pool-epsilon/anchor-e",
+        "bot-pool-zeta/anchor-f"
+      ],
+      "starred_topics": {
+        "bot-pool-alpha/anchor-a": [
+          "topic-web"
+        ],
+        "bot-pool-beta/anchor-b": [
+          "topic-ai"
+        ],
+        "bot-pool-gamma/anchor-c": [
+          "topic-cli"
+        ],
+        "bot-pool-delta/anchor-d": [
+          "topic-db"
+        ],
+        "bot-pool-epsilon/anchor-e": [
+          "topic-net"
+        ],
+        "bot-pool-zeta/anchor-f": [
+          "topic-ops"
+        ]
+      }
+    },
+    {
+      "actor_id": "pool-acct-11",
+      "created_at": "2026-12-03T08:00:00Z",
+      "public_repos": 5,
+      "original_repos": 0,
+      "contributions_total": 6,
+      "is_deleted": false,
+      "starred_at": "2026-12-20T02:44:00Z",
+      "starred_repos": [
+        "bot-pool-alpha/anchor-a",
+        "bot-pool-beta/anchor-b",
+        "bot-pool-gamma/anchor-c",
+        "bot-pool-delta/anchor-d",
+        "bot-pool-epsilon/anchor-e",
+        "bot-pool-zeta/anchor-f"
+      ],
+      "starred_topics": {
+        "bot-pool-alpha/anchor-a": [
+          "topic-web"
+        ],
+        "bot-pool-beta/anchor-b": [
+          "topic-ai"
+        ],
+        "bot-pool-gamma/anchor-c": [
+          "topic-cli"
+        ],
+        "bot-pool-delta/anchor-d": [
+          "topic-db"
+        ],
+        "bot-pool-epsilon/anchor-e": [
+          "topic-net"
+        ],
+        "bot-pool-zeta/anchor-f": [
+          "topic-ops"
+        ]
+      }
+    },
+    {
+      "actor_id": "pool-acct-12",
+      "created_at": "2026-12-01T08:00:00Z",
+      "public_repos": 5,
+      "original_repos": 0,
+      "contributions_total": 6,
+      "is_deleted": false,
+      "starred_at": "2026-12-20T02:48:00Z",
+      "starred_repos": [
+        "bot-pool-alpha/anchor-a",
+        "bot-pool-beta/anchor-b",
+        "bot-pool-gamma/anchor-c",
+        "bot-pool-delta/anchor-d",
+        "bot-pool-epsilon/anchor-e",
+        "bot-pool-zeta/anchor-f"
+      ],
+      "starred_topics": {
+        "bot-pool-alpha/anchor-a": [
+          "topic-web"
+        ],
+        "bot-pool-beta/anchor-b": [
+          "topic-ai"
+        ],
+        "bot-pool-gamma/anchor-c": [
+          "topic-cli"
+        ],
+        "bot-pool-delta/anchor-d": [
+          "topic-db"
+        ],
+        "bot-pool-epsilon/anchor-e": [
+          "topic-net"
+        ],
+        "bot-pool-zeta/anchor-f": [
+          "topic-ops"
+        ]
+      }
+    },
+    {
+      "actor_id": "pool-acct-13",
+      "created_at": "2026-12-02T08:00:00Z",
+      "public_repos": 5,
+      "original_repos": 0,
+      "contributions_total": 6,
+      "is_deleted": false,
+      "starred_at": "2026-12-20T02:52:00Z",
+      "starred_repos": [
+        "bot-pool-alpha/anchor-a",
+        "bot-pool-beta/anchor-b",
+        "bot-pool-gamma/anchor-c",
+        "bot-pool-delta/anchor-d",
+        "bot-pool-epsilon/anchor-e",
+        "bot-pool-zeta/anchor-f"
+      ],
+      "starred_topics": {
+        "bot-pool-alpha/anchor-a": [
+          "topic-web"
+        ],
+        "bot-pool-beta/anchor-b": [
+          "topic-ai"
+        ],
+        "bot-pool-gamma/anchor-c": [
+          "topic-cli"
+        ],
+        "bot-pool-delta/anchor-d": [
+          "topic-db"
+        ],
+        "bot-pool-epsilon/anchor-e": [
+          "topic-net"
+        ],
+        "bot-pool-zeta/anchor-f": [
+          "topic-ops"
+        ]
+      }
+    },
+    {
+      "actor_id": "pool-acct-14",
+      "created_at": "2026-12-03T08:00:00Z",
+      "public_repos": 5,
+      "original_repos": 0,
+      "contributions_total": 6,
+      "is_deleted": false,
+      "starred_at": "2026-12-20T02:56:00Z",
+      "starred_repos": [
+        "bot-pool-alpha/anchor-a",
+        "bot-pool-beta/anchor-b",
+        "bot-pool-gamma/anchor-c",
+        "bot-pool-delta/anchor-d",
+        "bot-pool-epsilon/anchor-e",
+        "bot-pool-zeta/anchor-f"
+      ],
+      "starred_topics": {
+        "bot-pool-alpha/anchor-a": [
+          "topic-web"
+        ],
+        "bot-pool-beta/anchor-b": [
+          "topic-ai"
+        ],
+        "bot-pool-gamma/anchor-c": [
+          "topic-cli"
+        ],
+        "bot-pool-delta/anchor-d": [
+          "topic-db"
+        ],
+        "bot-pool-epsilon/anchor-e": [
+          "topic-net"
+        ],
+        "bot-pool-zeta/anchor-f": [
+          "topic-ops"
+        ]
+      }
+    },
+    {
+      "actor_id": "pool-acct-15",
+      "created_at": "2026-12-01T08:00:00Z",
+      "public_repos": 5,
+      "original_repos": 0,
+      "contributions_total": 6,
+      "is_deleted": false,
+      "starred_at": "2026-12-20T03:00:00Z",
+      "starred_repos": [
+        "bot-pool-alpha/anchor-a",
+        "bot-pool-beta/anchor-b",
+        "bot-pool-gamma/anchor-c",
+        "bot-pool-delta/anchor-d",
+        "bot-pool-epsilon/anchor-e",
+        "bot-pool-zeta/anchor-f"
+      ],
+      "starred_topics": {
+        "bot-pool-alpha/anchor-a": [
+          "topic-web"
+        ],
+        "bot-pool-beta/anchor-b": [
+          "topic-ai"
+        ],
+        "bot-pool-gamma/anchor-c": [
+          "topic-cli"
+        ],
+        "bot-pool-delta/anchor-d": [
+          "topic-db"
+        ],
+        "bot-pool-epsilon/anchor-e": [
+          "topic-net"
+        ],
+        "bot-pool-zeta/anchor-f": [
+          "topic-ops"
+        ]
+      }
+    },
+    {
+      "actor_id": "pool-acct-16",
+      "created_at": "2026-12-02T08:00:00Z",
+      "public_repos": 5,
+      "original_repos": 0,
+      "contributions_total": 6,
+      "is_deleted": true,
+      "starred_at": "2026-12-20T03:04:00Z",
+      "starred_repos": [
+        "bot-pool-alpha/anchor-a",
+        "bot-pool-beta/anchor-b",
+        "bot-pool-gamma/anchor-c",
+        "bot-pool-delta/anchor-d",
+        "bot-pool-epsilon/anchor-e",
+        "bot-pool-zeta/anchor-f"
+      ],
+      "starred_topics": {
+        "bot-pool-alpha/anchor-a": [
+          "topic-web"
+        ],
+        "bot-pool-beta/anchor-b": [
+          "topic-ai"
+        ],
+        "bot-pool-gamma/anchor-c": [
+          "topic-cli"
+        ],
+        "bot-pool-delta/anchor-d": [
+          "topic-db"
+        ],
+        "bot-pool-epsilon/anchor-e": [
+          "topic-net"
+        ],
+        "bot-pool-zeta/anchor-f": [
+          "topic-ops"
+        ]
+      }
+    },
+    {
+      "actor_id": "pool-acct-17",
+      "created_at": "2026-12-03T08:00:00Z",
+      "public_repos": 5,
+      "original_repos": 0,
+      "contributions_total": 6,
+      "is_deleted": true,
+      "starred_at": "2026-12-20T03:08:00Z",
+      "starred_repos": [
+        "bot-pool-alpha/anchor-a",
+        "bot-pool-beta/anchor-b",
+        "bot-pool-gamma/anchor-c",
+        "bot-pool-delta/anchor-d",
+        "bot-pool-epsilon/anchor-e",
+        "bot-pool-zeta/anchor-f"
+      ],
+      "starred_topics": {
+        "bot-pool-alpha/anchor-a": [
+          "topic-web"
+        ],
+        "bot-pool-beta/anchor-b": [
+          "topic-ai"
+        ],
+        "bot-pool-gamma/anchor-c": [
+          "topic-cli"
+        ],
+        "bot-pool-delta/anchor-d": [
+          "topic-db"
+        ],
+        "bot-pool-epsilon/anchor-e": [
+          "topic-net"
+        ],
+        "bot-pool-zeta/anchor-f": [
+          "topic-ops"
+        ]
+      }
+    },
+    {
+      "actor_id": "pool-acct-18",
+      "created_at": "2026-12-01T08:00:00Z",
+      "public_repos": 5,
+      "original_repos": 0,
+      "contributions_total": 6,
+      "is_deleted": true,
+      "starred_at": "2026-12-20T03:12:00Z",
+      "starred_repos": [
+        "bot-pool-alpha/anchor-a",
+        "bot-pool-beta/anchor-b",
+        "bot-pool-gamma/anchor-c",
+        "bot-pool-delta/anchor-d",
+        "bot-pool-epsilon/anchor-e",
+        "bot-pool-zeta/anchor-f"
+      ],
+      "starred_topics": {
+        "bot-pool-alpha/anchor-a": [
+          "topic-web"
+        ],
+        "bot-pool-beta/anchor-b": [
+          "topic-ai"
+        ],
+        "bot-pool-gamma/anchor-c": [
+          "topic-cli"
+        ],
+        "bot-pool-delta/anchor-d": [
+          "topic-db"
+        ],
+        "bot-pool-epsilon/anchor-e": [
+          "topic-net"
+        ],
+        "bot-pool-zeta/anchor-f": [
+          "topic-ops"
+        ]
+      }
+    },
+    {
+      "actor_id": "pool-acct-19",
+      "created_at": "2026-12-02T08:00:00Z",
+      "public_repos": 5,
+      "original_repos": 0,
+      "contributions_total": 6,
+      "is_deleted": true,
+      "starred_at": "2026-12-20T03:16:00Z",
+      "starred_repos": [
+        "bot-pool-alpha/anchor-a",
+        "bot-pool-beta/anchor-b",
+        "bot-pool-gamma/anchor-c",
+        "bot-pool-delta/anchor-d",
+        "bot-pool-epsilon/anchor-e",
+        "bot-pool-zeta/anchor-f"
+      ],
+      "starred_topics": {
+        "bot-pool-alpha/anchor-a": [
+          "topic-web"
+        ],
+        "bot-pool-beta/anchor-b": [
+          "topic-ai"
+        ],
+        "bot-pool-gamma/anchor-c": [
+          "topic-cli"
+        ],
+        "bot-pool-delta/anchor-d": [
+          "topic-db"
+        ],
+        "bot-pool-epsilon/anchor-e": [
+          "topic-net"
+        ],
+        "bot-pool-zeta/anchor-f": [
+          "topic-ops"
+        ]
+      }
+    }
+  ],
+  "commits": [
+    {
+      "sha": "f0e1d2c3b4a50000",
+      "authored_at": "2026-11-25T14:00:00Z",
+      "author_id": "maint-0",
+      "message": "feat(core-0): implement deterministic state check",
+      "files": [
+        "src/core_0.py",
+        "tests/test_core_0.py"
+      ]
+    },
+    {
+      "sha": "f0e1d2c3b4a50001",
+      "authored_at": "2026-11-27T14:00:00Z",
+      "author_id": "maint-1",
+      "message": "feat(core-1): implement deterministic state check",
+      "files": [
+        "src/core_1.py",
+        "tests/test_core_1.py"
+      ]
+    },
+    {
+      "sha": "f0e1d2c3b4a50002",
+      "authored_at": "2026-11-29T14:00:00Z",
+      "author_id": "maint-2",
+      "message": "feat(core-2): implement deterministic state check",
+      "files": [
+        "src/core_2.py",
+        "tests/test_core_2.py"
+      ]
+    },
+    {
+      "sha": "f0e1d2c3b4a50003",
+      "authored_at": "2026-12-01T14:00:00Z",
+      "author_id": "maint-0",
+      "message": "feat(core-3): implement deterministic state check",
+      "files": [
+        "src/core_3.py",
+        "tests/test_core_3.py"
+      ]
+    },
+    {
+      "sha": "f0e1d2c3b4a50004",
+      "authored_at": "2026-12-03T14:00:00Z",
+      "author_id": "maint-1",
+      "message": "feat(core-4): implement deterministic state check",
+      "files": [
+        "src/core_4.py",
+        "tests/test_core_4.py"
+      ]
+    },
+    {
+      "sha": "f0e1d2c3b4a50005",
+      "authored_at": "2026-12-05T14:00:00Z",
+      "author_id": "maint-2",
+      "message": "feat(core-5): implement deterministic state check",
+      "files": [
+        "src/core_5.py",
+        "tests/test_core_5.py"
+      ]
+    },
+    {
+      "sha": "f0e1d2c3b4a50006",
+      "authored_at": "2026-12-07T14:00:00Z",
+      "author_id": "maint-0",
+      "message": "feat(core-6): implement deterministic state check",
+      "files": [
+        "src/core_6.py",
+        "tests/test_core_6.py"
+      ]
+    },
+    {
+      "sha": "f0e1d2c3b4a50007",
+      "authored_at": "2026-12-09T14:00:00Z",
+      "author_id": "maint-1",
+      "message": "feat(core-7): implement deterministic state check",
+      "files": [
+        "src/core_7.py",
+        "tests/test_core_7.py"
+      ]
+    },
+    {
+      "sha": "f0e1d2c3b4a50008",
+      "authored_at": "2026-12-11T14:00:00Z",
+      "author_id": "maint-2",
+      "message": "feat(core-8): implement deterministic state check",
+      "files": [
+        "src/core_8.py",
+        "tests/test_core_8.py"
+      ]
+    },
+    {
+      "sha": "f0e1d2c3b4a50009",
+      "authored_at": "2026-12-13T14:00:00Z",
+      "author_id": "maint-0",
+      "message": "feat(core-9): implement deterministic state check",
+      "files": [
+        "src/core_9.py",
+        "tests/test_core_9.py"
+      ]
+    },
+    {
+      "sha": "f0e1d2c3b4a5000a",
+      "authored_at": "2026-12-15T14:00:00Z",
+      "author_id": "maint-1",
+      "message": "feat(core-10): implement deterministic state check",
+      "files": [
+        "src/core_10.py",
+        "tests/test_core_10.py"
+      ]
+    },
+    {
+      "sha": "f0e1d2c3b4a5000b",
+      "authored_at": "2026-12-17T14:00:00Z",
+      "author_id": "maint-2",
+      "message": "feat(core-11): implement deterministic state check",
+      "files": [
+        "src/core_11.py",
+        "tests/test_core_11.py"
+      ]
+    }
+  ],
+  "releases": [],
+  "external_issue_authors": 12,
+  "external_pr_authors": 6,
+  "diverged_forks": 14,
+  "workflow_matrix_jobs": 1,
+  "external_catalysts": [],
+  "packages": [],
+  "static_files": {
+    "README.md": "# demo-tool\nSynthetic baseline repository.\n",
+    "src/demo_tool.py": "def run() -> int:\n    return 0\n"
+  },
+  "static_truncated": false,
+  "channels": [
+    {
+      "channel": "repo_meta",
+      "status": "ok",
+      "items": 1,
+      "note": ""
+    },
+    {
+      "channel": "stars_history",
+      "status": "ok",
+      "items": 30,
+      "note": ""
+    },
+    {
+      "channel": "events",
+      "status": "ok",
+      "items": 20,
+      "note": ""
+    },
+    {
+      "channel": "forks",
+      "status": "ok",
+      "items": 25,
+      "note": ""
+    },
+    {
+      "channel": "commits",
+      "status": "ok",
+      "items": 12,
+      "note": ""
+    }
+  ],
+  "api_calls_used": 10,
+  "api_calls_budget": 30
+}

@@ -1,0 +1,32 @@
+{
+  "repo": "synth-org/cluster-demo",
+  "fetched_at": "2026-10-15T12:00:00Z",
+  "mode": "skill-vetting",
+  "stars_total": 600,
+  "forks_count": 3,
+  "subscribers_count": 2,
+  "created_at": "2026-02-01T00:00:00Z",
+  "description": "Synthetic bot-pool co-star cluster fixture.",
+  "topics": ["tool"],
+  "file_paths": ["src/app.py", "README.md"],
+  "external_issue_authors": 0,
+  "external_pr_authors": 0,
+  "diverged_forks": 0,
+  "actors": [
+    {"actor_id": "bot-pool-01", "created_at": "2026-08-01T01:00:00Z", "public_repos": 5, "original_repos": 0, "contributions_total": 6, "starred_at": "2026-09-10T02:00:00Z", "starred_repos": ["pool-a/r1", "pool-b/r2", "pool-c/r3", "pool-d/r4"], "starred_topics": {"pool-a/r1": ["ml"], "pool-b/r2": ["web"], "pool-c/r3": ["devops"], "pool-d/r4": ["cli"]}},
+    {"actor_id": "bot-pool-02", "created_at": "2026-08-02T01:00:00Z", "public_repos": 4, "original_repos": 0, "contributions_total": 5, "starred_at": "2026-09-10T02:05:00Z", "starred_repos": ["pool-a/r1", "pool-b/r2", "pool-c/r3", "pool-d/r4"], "starred_topics": {"pool-a/r1": ["ml"], "pool-b/r2": ["web"], "pool-c/r3": ["devops"], "pool-d/r4": ["cli"]}},
+    {"actor_id": "bot-pool-03", "created_at": "2026-08-03T01:00:00Z", "public_repos": 6, "original_repos": 0, "contributions_total": 7, "starred_at": "2026-09-10T02:10:00Z", "starred_repos": ["pool-a/r1", "pool-b/r2", "pool-c/r3", "pool-d/r4"], "starred_topics": {"pool-a/r1": ["ml"], "pool-b/r2": ["web"], "pool-c/r3": ["devops"], "pool-d/r4": ["cli"]}},
+    {"actor_id": "bot-pool-04", "created_at": "2026-08-04T01:00:00Z", "public_repos": 5, "original_repos": 0, "contributions_total": 6, "starred_at": "2026-09-10T02:15:00Z", "starred_repos": ["pool-a/r1", "pool-b/r2", "pool-c/r3", "pool-d/r4"], "starred_topics": {"pool-a/r1": ["ml"], "pool-b/r2": ["web"], "pool-c/r3": ["devops"], "pool-d/r4": ["cli"]}},
+    {"actor_id": "bot-pool-05", "created_at": "2026-08-05T01:00:00Z", "public_repos": 4, "original_repos": 0, "contributions_total": 5, "starred_at": "2026-09-10T02:20:00Z", "starred_repos": ["pool-a/r1", "pool-b/r2", "pool-c/r3", "pool-d/r4"], "starred_topics": {"pool-a/r1": ["ml"], "pool-b/r2": ["web"], "pool-c/r3": ["devops"], "pool-d/r4": ["cli"]}},
+    {"actor_id": "bot-pool-06", "created_at": "2026-08-06T01:00:00Z", "public_repos": 5, "original_repos": 0, "contributions_total": 6, "starred_at": "2026-09-10T02:25:00Z", "starred_repos": ["pool-a/r1", "pool-b/r2", "pool-c/r3", "pool-d/r4"], "starred_topics": {"pool-a/r1": ["ml"], "pool-b/r2": ["web"], "pool-c/r3": ["devops"], "pool-d/r4": ["cli"]}},
+    {"actor_id": "demo-user-01", "created_at": "2021-03-11T10:00:00Z", "public_repos": 12, "original_repos": 8, "contributions_total": 340, "starred_at": "2026-09-09T14:00:00Z", "starred_repos": ["org-x/alpha-1", "org-y/beta-2"]},
+    {"actor_id": "demo-user-02", "created_at": "2020-07-19T08:00:00Z", "public_repos": 20, "original_repos": 14, "contributions_total": 512, "starred_at": "2026-09-11T16:00:00Z", "starred_repos": ["org-z/gamma-3", "org-w/delta-4"]},
+    {"actor_id": "demo-user-03", "created_at": "2022-01-05T11:00:00Z", "public_repos": 9, "original_repos": 6, "contributions_total": 201, "starred_at": "2026-09-12T12:00:00Z", "starred_repos": ["org-k/eps-5", "org-m/zeta-6"]},
+    {"actor_id": "demo-user-04", "is_deleted": true, "starred_at": "2026-09-10T02:30:00Z"}
+  ],
+  "channels": [
+    {"channel": "repo_meta", "status": "ok", "items": 1},
+    {"channel": "events", "status": "ok", "items": 10},
+    {"channel": "issues_prs_forks", "status": "ok", "items": 0}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "@synth/sample-clean-skill",
+  "version": "1.2.3",
+  "scripts": {
+    "test": "node --test"
+  }
+}

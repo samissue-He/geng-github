@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="geng-github — GitHub 耿同学">
+  <defs>
+    <linearGradient id="bg-wash" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAFBFD"/>
+      <stop offset="60%" stop-color="#F7F9FC"/>
+      <stop offset="100%" stop-color="#EFF3FA"/>
+    </linearGradient>
+
+    <linearGradient id="cobalt-ribbon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.00"/>
+      <stop offset="22%" stop-color="#2563EB" stop-opacity="0.16"/>
+      <stop offset="65%" stop-color="#1D4ED8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#1E40AF" stop-opacity="0.08"/>
+    </linearGradient>
+
+    <linearGradient id="cobalt-stroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.0"/>
+      <stop offset="18%" stop-color="#1D4ED8" stop-opacity="0.85"/>
+      <stop offset="82%" stop-color="#2563EB" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0.18"/>
+    </linearGradient>
+
+    <linearGradient id="amber-ribbon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.00"/>
+      <stop offset="30%" stop-color="#EA580C" stop-opacity="0.14"/>
+      <stop offset="56%" stop-color="#D97706" stop-opacity="0.22"/>
+      <stop offset="82%" stop-color="#EA580C" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#EA580C" stop-opacity="0.00"/>
+    </linearGradient>
+
+    <linearGradient id="amber-stroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EA580C" stop-opacity="0.0"/>
+      <stop offset="22%" stop-color="#D97706" stop-opacity="0.68"/>
+      <stop offset="52%" stop-color="#EA580C" stop-opacity="0.82"/>
+      <stop offset="78%" stop-color="#D97706" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#EA580C" stop-opacity="0.0"/>
+    </linearGradient>
+
+    <linearGradient id="slate-ribbon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.0"/>
+      <stop offset="35%" stop-color="#334155" stop-opacity="0.06"/>
+      <stop offset="75%" stop-color="#1E3A8A" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.0"/>
+    </linearGradient>
+
+    <radialGradient id="soft-glow" cx="76%" cy="46%" r="34%">
+      <stop offset="0%" stop-color="#DBEAFE" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#FAFBFD" stop-opacity="0.0"/>
+    </radialGradient>
+
+    <clipPath id="canvas-clip">
+      <rect x="0" y="0" width="1280" height="320"/>
+    </clipPath>
+  </defs>
+
+  <!-- Luminous editorial canvas -->
+  <rect width="1280" height="320" fill="url(#bg-wash)"/>
+  <rect width="1280" height="320" fill="url(#soft-glow)"/>
+
+  <!-- Right abstract signal-separation ribbon motif (zero boxes, zero labels) -->
+  <g clip-path="url(#canvas-clip)">
+    <!-- Distant tranquil slate harmonic ribbon -->
+    <path d="M 580 230 C 680 224, 758 198, 876 184 C 995 170, 1114 176, 1300 144 L 1300 264 C 1120 278, 984 262, 860 268 C 742 274, 658 268, 580 256 Z"
+          fill="url(#slate-ribbon)"/>
+
+    <!-- Translucent amber crest gently parting upward and rejoining -->
+    <path d="M 610 194 C 710 186, 790 128, 895 86 C 978 52, 1055 72, 1138 118 C 1192 148, 1236 164, 1300 160
+             C 1228 182, 1172 174, 1106 146 C 1024 112, 962 110, 888 138 C 794 174, 712 204, 610 202 Z"
+          fill="url(#amber-ribbon)"/>
+    <path d="M 620 194 C 716 186, 792 128, 896 86 C 978 53, 1056 72, 1138 118 C 1192 148, 1236 164, 1296 160"
+          fill="none" stroke="url(#amber-stroke)" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M 692 184 C 772 162, 836 118, 912 102 C 986 86, 1044 104, 1110 132"
+          fill="none" stroke="url(#amber-stroke)" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+
+    <!-- Flowing translucent cobalt primary baseline ribbon (starts cleanly right of subtitle) -->
+    <path d="M 555 214 C 655 208, 736 186, 844 172 C 954 158, 1044 162, 1156 130 C 1212 114, 1254 102, 1300 92
+             L 1300 146 C 1250 156, 1200 170, 1144 182 C 1028 208, 938 200, 830 210 C 722 220, 642 230, 555 228 Z"
+          fill="url(#cobalt-ribbon)"/>
+    <path d="M 575 214 C 668 208, 742 186, 848 172 C 956 158, 1046 162, 1156 130 C 1210 114, 1252 102, 1296 92"
+          fill="none" stroke="url(#cobalt-stroke)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 612 224 C 696 218, 768 200, 864 188 C 966 176, 1052 178, 1168 150 C 1220 138, 1260 126, 1296 118"
+          fill="none" stroke="url(#cobalt-stroke)" stroke-width="1.2" stroke-linecap="round" opacity="0.42"/>
+  </g>
+
+  <!-- Subtle bottom rule grounding the masthead -->
+  <line x1="0" y1="319" x2="1280" y2="319" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Left editorial typographic anchor -->
+  <g transform="translate(88, 0)">
+    <!-- Minimalist geometric dual-wave prism emblem -->
+    <g transform="translate(0, 74)">
+      <rect x="0" y="0" width="44" height="44" rx="11" fill="#0F172A"/>
+      <!-- Clean parting wave curves inside mark -->
+      <path d="M 9 28 C 16 28, 19 20, 26 20 C 31 20, 33 23, 35 23"
+            fill="none" stroke="#60A5FA" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M 9 28 C 16 27, 20 14, 27 13 C 31 12.5, 33 15, 35 16"
+            fill="none" stroke="#F59E0B" stroke-width="2.2" stroke-linecap="round" opacity="0.92"/>
+      <circle cx="27" cy="13" r="2.2" fill="#FBBF24"/>
+    </g>
+
+    <!-- Companion Chinese label beside emblem -->
+    <text x="58" y="103"
+          font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, Microsoft YaHei, sans-serif"
+          font-size="20" font-weight="500" letter-spacing="0.4" fill="#475569">
+      GitHub 耿同学
+    </text>
+
+    <!-- Bold clean title -->
+    <text x="0" y="182"
+          font-family="SF Pro Display, Helvetica Neue, Inter, Arial, sans-serif"
+          font-size="60" font-weight="700" letter-spacing="-1.8" fill="#0F172A">
+      geng-github
+    </text>
+
+    <!-- Single calm subtitle -->
+    <text x="2" y="224"
+          font-family="SF Pro Text, Helvetica Neue, Inter, Arial, sans-serif"
+          font-size="18.5" font-weight="400" letter-spacing="-0.1" fill="#475569">
+      Open-Source Star, Download &amp; Skill Integrity Auditor
+    </text>
+  </g>
+</svg>

@@ -1,0 +1,794 @@
+{
+  "repo": "synth-org/sample-skill",
+  "fetched_at": "2026-12-23T00:00:00Z",
+  "mode": "skill-vetting",
+  "stars_total": 5013,
+  "forks_count": 601,
+  "subscribers_count": 140,
+  "created_at": "2026-06-01T00:00:00Z",
+  "pushed_at": "2026-12-22T12:00:00Z",
+  "description": "Synthetic sample skill demonstrating a viral release launch.",
+  "topics": [
+    "cli",
+    "automation",
+    "agent-skill"
+  ],
+  "file_paths": [
+    "SKILL.md",
+    "README.md",
+    "pyproject.toml",
+    "src/sample_skill.py",
+    "tests/test_skill.py"
+  ],
+  "daily_stars": [
+    {
+      "date": "2026-11-23",
+      "count": 18
+    },
+    {
+      "date": "2026-11-24",
+      "count": 19
+    },
+    {
+      "date": "2026-11-25",
+      "count": 20
+    },
+    {
+      "date": "2026-11-26",
+      "count": 18
+    },
+    {
+      "date": "2026-11-27",
+      "count": 19
+    },
+    {
+      "date": "2026-11-28",
+      "count": 20
+    },
+    {
+      "date": "2026-11-29",
+      "count": 18
+    },
+    {
+      "date": "2026-11-30",
+      "count": 19
+    },
+    {
+      "date": "2026-12-01",
+      "count": 20
+    },
+    {
+      "date": "2026-12-02",
+      "count": 18
+    },
+    {
+      "date": "2026-12-03",
+      "count": 19
+    },
+    {
+      "date": "2026-12-04",
+      "count": 20
+    },
+    {
+      "date": "2026-12-05",
+      "count": 18
+    },
+    {
+      "date": "2026-12-06",
+      "count": 19
+    },
+    {
+      "date": "2026-12-07",
+      "count": 20
+    },
+    {
+      "date": "2026-12-08",
+      "count": 18
+    },
+    {
+      "date": "2026-12-09",
+      "count": 19
+    },
+    {
+      "date": "2026-12-10",
+      "count": 1800
+    },
+    {
+      "date": "2026-12-11",
+      "count": 1900
+    },
+    {
+      "date": "2026-12-12",
+      "count": 800
+    },
+    {
+      "date": "2026-12-13",
+      "count": 20
+    },
+    {
+      "date": "2026-12-14",
+      "count": 18
+    },
+    {
+      "date": "2026-12-15",
+      "count": 19
+    },
+    {
+      "date": "2026-12-16",
+      "count": 20
+    },
+    {
+      "date": "2026-12-17",
+      "count": 18
+    },
+    {
+      "date": "2026-12-18",
+      "count": 19
+    },
+    {
+      "date": "2026-12-19",
+      "count": 20
+    },
+    {
+      "date": "2026-12-20",
+      "count": 18
+    },
+    {
+      "date": "2026-12-21",
+      "count": 19
+    },
+    {
+      "date": "2026-12-22",
+      "count": 20
+    }
+  ],
+  "star_timestamps": [
+    "2026-12-10T00:00:00Z",
+    "2026-12-10T01:17:00Z",
+    "2026-12-10T02:34:00Z",
+    "2026-12-10T03:51:00Z",
+    "2026-12-10T04:08:00Z",
+    "2026-12-10T05:25:00Z",
+    "2026-12-10T06:42:00Z",
+    "2026-12-10T07:59:00Z",
+    "2026-12-10T08:16:00Z",
+    "2026-12-10T09:33:00Z",
+    "2026-12-10T10:50:00Z",
+    "2026-12-10T11:07:00Z",
+    "2026-12-10T12:24:00Z",
+    "2026-12-10T13:41:00Z",
+    "2026-12-10T14:58:00Z",
+    "2026-12-10T15:15:00Z",
+    "2026-12-10T16:32:00Z",
+    "2026-12-10T17:49:00Z",
+    "2026-12-10T18:06:00Z",
+    "2026-12-10T19:23:00Z",
+    "2026-12-10T20:40:00Z",
+    "2026-12-10T21:57:00Z",
+    "2026-12-10T22:14:00Z",
+    "2026-12-10T23:31:00Z",
+    "2026-12-11T00:48:00Z",
+    "2026-12-11T01:05:00Z",
+    "2026-12-11T02:22:00Z",
+    "2026-12-11T03:39:00Z",
+    "2026-12-11T04:56:00Z",
+    "2026-12-11T05:13:00Z",
+    "2026-12-11T06:30:00Z",
+    "2026-12-11T07:47:00Z",
+    "2026-12-11T08:04:00Z",
+    "2026-12-11T09:21:00Z",
+    "2026-12-11T10:38:00Z",
+    "2026-12-11T11:55:00Z",
+    "2026-12-11T12:12:00Z",
+    "2026-12-11T13:29:00Z",
+    "2026-12-11T14:46:00Z",
+    "2026-12-11T15:03:00Z",
+    "2026-12-11T16:20:00Z",
+    "2026-12-11T17:37:00Z",
+    "2026-12-11T18:54:00Z",
+    "2026-12-11T19:11:00Z",
+    "2026-12-11T20:28:00Z",
+    "2026-12-11T21:45:00Z",
+    "2026-12-11T22:02:00Z",
+    "2026-12-11T23:19:00Z"
+  ],
+  "timestamps_from_archive_only": false,
+  "actors": [
+    {
+      "actor_id": "demo-dev-00",
+      "created_at": "2020-01-15T00:00:00Z",
+      "public_repos": 12,
+      "original_repos": 6,
+      "contributions_total": 180,
+      "is_deleted": false,
+      "starred_at": "2026-12-10T00:15:00Z",
+      "starred_repos": [
+        "oss-org-0/proj-00",
+        "tools-org-0/lib-00"
+      ],
+      "starred_topics": {
+        "oss-org-0/proj-00": [
+          "topic-0"
+        ],
+        "tools-org-0/lib-00": [
+          "domain-0"
+        ]
+      }
+    },
+    {
+      "actor_id": "demo-dev-01",
+      "created_at": "2020-04-19T00:00:00Z",
+      "public_repos": 13,
+      "original_repos": 7,
+      "contributions_total": 205,
+      "is_deleted": false,
+      "starred_at": "2026-12-10T03:15:00Z",
+      "starred_repos": [
+        "oss-org-1/proj-01",
+        "tools-org-1/lib-01"
+      ],
+      "starred_topics": {
+        "oss-org-1/proj-01": [
+          "topic-1"
+        ],
+        "tools-org-1/lib-01": [
+          "domain-1"
+        ]
+      }
+    },
+    {
+      "actor_id": "demo-dev-02",
+      "created_at": "2020-07-23T00:00:00Z",
+      "public_repos": 14,
+      "original_repos": 8,
+      "contributions_total": 230,
+      "is_deleted": false,
+      "starred_at": "2026-12-10T06:15:00Z",
+      "starred_repos": [
+        "oss-org-2/proj-02",
+        "tools-org-2/lib-02"
+      ],
+      "starred_topics": {
+        "oss-org-2/proj-02": [
+          "topic-2"
+        ],
+        "tools-org-2/lib-02": [
+          "domain-2"
+        ]
+      }
+    },
+    {
+      "actor_id": "demo-dev-03",
+      "created_at": "2020-10-26T00:00:00Z",
+      "public_repos": 15,
+      "original_repos": 9,
+      "contributions_total": 255,
+      "is_deleted": false,
+      "starred_at": "2026-12-10T09:15:00Z",
+      "starred_repos": [
+        "oss-org-3/proj-03",
+        "tools-org-3/lib-03"
+      ],
+      "starred_topics": {
+        "oss-org-3/proj-03": [
+          "topic-3"
+        ],
+        "tools-org-3/lib-03": [
+          "domain-3"
+        ]
+      }
+    },
+    {
+      "actor_id": "demo-dev-04",
+      "created_at": "2021-01-29T00:00:00Z",
+      "public_repos": 16,
+      "original_repos": 10,
+      "contributions_total": 280,
+      "is_deleted": false,
+      "starred_at": "2026-12-10T12:15:00Z",
+      "starred_repos": [
+        "oss-org-4/proj-04",
+        "tools-org-4/lib-04"
+      ],
+      "starred_topics": {
+        "oss-org-4/proj-04": [
+          "topic-4"
+        ],
+        "tools-org-4/lib-04": [
+          "domain-0"
+        ]
+      }
+    },
+    {
+      "actor_id": "demo-dev-05",
+      "created_at": "2021-05-04T00:00:00Z",
+      "public_repos": 17,
+      "original_repos": 6,
+      "contributions_total": 305,
+      "is_deleted": false,
+      "starred_at": "2026-12-10T15:15:00Z",
+      "starred_repos": [
+        "oss-org-5/proj-05",
+        "tools-org-0/lib-05"
+      ],
+      "starred_topics": {
+        "oss-org-5/proj-05": [
+          "topic-0"
+        ],
+        "tools-org-0/lib-05": [
+          "domain-1"
+        ]
+      }
+    },
+    {
+      "actor_id": "demo-dev-06",
+      "created_at": "2021-08-07T00:00:00Z",
+      "public_repos": 18,
+      "original_repos": 7,
+      "contributions_total": 330,
+      "is_deleted": false,
+      "starred_at": "2026-12-10T18:15:00Z",
+      "starred_repos": [
+        "oss-org-0/proj-06",
+        "tools-org-1/lib-06"
+      ],
+      "starred_topics": {
+        "oss-org-0/proj-06": [
+          "topic-1"
+        ],
+        "tools-org-1/lib-06": [
+          "domain-2"
+        ]
+      }
+    },
+    {
+      "actor_id": "demo-dev-07",
+      "created_at": "2021-11-10T00:00:00Z",
+      "public_repos": 12,
+      "original_repos": 8,
+      "contributions_total": 355,
+      "is_deleted": false,
+      "starred_at": "2026-12-10T21:15:00Z",
+      "starred_repos": [
+        "oss-org-1/proj-07",
+        "tools-org-2/lib-07"
+      ],
+      "starred_topics": {
+        "oss-org-1/proj-07": [
+          "topic-2"
+        ],
+        "tools-org-2/lib-07": [
+          "domain-3"
+        ]
+      }
+    },
+    {
+      "actor_id": "demo-dev-08",
+      "created_at": "2022-02-13T00:00:00Z",
+      "public_repos": 13,
+      "original_repos": 9,
+      "contributions_total": 380,
+      "is_deleted": false,
+      "starred_at": "2026-12-11T00:15:00Z",
+      "starred_repos": [
+        "oss-org-2/proj-08",
+        "tools-org-3/lib-08"
+      ],
+      "starred_topics": {
+        "oss-org-2/proj-08": [
+          "topic-3"
+        ],
+        "tools-org-3/lib-08": [
+          "domain-0"
+        ]
+      }
+    },
+    {
+      "actor_id": "demo-dev-09",
+      "created_at": "2022-05-19T00:00:00Z",
+      "public_repos": 14,
+      "original_repos": 10,
+      "contributions_total": 405,
+      "is_deleted": false,
+      "starred_at": "2026-12-11T03:15:00Z",
+      "starred_repos": [
+        "oss-org-3/proj-09",
+        "tools-org-4/lib-09"
+      ],
+      "starred_topics": {
+        "oss-org-3/proj-09": [
+          "topic-4"
+        ],
+        "tools-org-4/lib-09": [
+          "domain-1"
+        ]
+      }
+    },
+    {
+      "actor_id": "demo-dev-10",
+      "created_at": "2022-08-22T00:00:00Z",
+      "public_repos": 15,
+      "original_repos": 6,
+      "contributions_total": 430,
+      "is_deleted": false,
+      "starred_at": "2026-12-11T06:15:00Z",
+      "starred_repos": [
+        "oss-org-4/proj-10",
+        "tools-org-0/lib-10"
+      ],
+      "starred_topics": {
+        "oss-org-4/proj-10": [
+          "topic-0"
+        ],
+        "tools-org-0/lib-10": [
+          "domain-2"
+        ]
+      }
+    },
+    {
+      "actor_id": "demo-dev-11",
+      "created_at": "2022-11-25T00:00:00Z",
+      "public_repos": 16,
+      "original_repos": 7,
+      "contributions_total": 455,
+      "is_deleted": false,
+      "starred_at": "2026-12-11T09:15:00Z",
+      "starred_repos": [
+        "oss-org-5/proj-11",
+        "tools-org-1/lib-11"
+      ],
+      "starred_topics": {
+        "oss-org-5/proj-11": [
+          "topic-1"
+        ],
+        "tools-org-1/lib-11": [
+          "domain-3"
+        ]
+      }
+    },
+    {
+      "actor_id": "demo-dev-12",
+      "created_at": "2023-02-28T00:00:00Z",
+      "public_repos": 17,
+      "original_repos": 8,
+      "contributions_total": 480,
+      "is_deleted": false,
+      "starred_at": "2026-12-11T12:15:00Z",
+      "starred_repos": [
+        "oss-org-0/proj-12",
+        "tools-org-2/lib-12"
+      ],
+      "starred_topics": {
+        "oss-org-0/proj-12": [
+          "topic-2"
+        ],
+        "tools-org-2/lib-12": [
+          "domain-0"
+        ]
+      }
+    },
+    {
+      "actor_id": "demo-dev-13",
+      "created_at": "2023-06-03T00:00:00Z",
+      "public_repos": 18,
+      "original_repos": 9,
+      "contributions_total": 505,
+      "is_deleted": false,
+      "starred_at": "2026-12-11T15:15:00Z",
+      "starred_repos": [
+        "oss-org-1/proj-13",
+        "tools-org-3/lib-13"
+      ],
+      "starred_topics": {
+        "oss-org-1/proj-13": [
+          "topic-3"
+        ],
+        "tools-org-3/lib-13": [
+          "domain-1"
+        ]
+      }
+    },
+    {
+      "actor_id": "demo-dev-14",
+      "created_at": "2023-09-06T00:00:00Z",
+      "public_repos": 12,
+      "original_repos": 10,
+      "contributions_total": 530,
+      "is_deleted": false,
+      "starred_at": "2026-12-11T18:15:00Z",
+      "starred_repos": [
+        "oss-org-2/proj-14",
+        "tools-org-4/lib-14"
+      ],
+      "starred_topics": {
+        "oss-org-2/proj-14": [
+          "topic-4"
+        ],
+        "tools-org-4/lib-14": [
+          "domain-2"
+        ]
+      }
+    },
+    {
+      "actor_id": "demo-dev-15",
+      "created_at": "2023-12-10T00:00:00Z",
+      "public_repos": 13,
+      "original_repos": 6,
+      "contributions_total": 555,
+      "is_deleted": false,
+      "starred_at": "2026-12-11T21:15:00Z",
+      "starred_repos": [
+        "oss-org-3/proj-15",
+        "tools-org-0/lib-15"
+      ],
+      "starred_topics": {
+        "oss-org-3/proj-15": [
+          "topic-0"
+        ],
+        "tools-org-0/lib-15": [
+          "domain-3"
+        ]
+      }
+    },
+    {
+      "actor_id": "demo-dev-16",
+      "created_at": "2024-03-14T00:00:00Z",
+      "public_repos": 14,
+      "original_repos": 7,
+      "contributions_total": 580,
+      "is_deleted": false,
+      "starred_at": "2026-12-12T00:15:00Z",
+      "starred_repos": [
+        "oss-org-4/proj-16",
+        "tools-org-1/lib-16"
+      ],
+      "starred_topics": {
+        "oss-org-4/proj-16": [
+          "topic-1"
+        ],
+        "tools-org-1/lib-16": [
+          "domain-0"
+        ]
+      }
+    },
+    {
+      "actor_id": "demo-dev-17",
+      "created_at": "2024-06-17T00:00:00Z",
+      "public_repos": 15,
+      "original_repos": 8,
+      "contributions_total": 605,
+      "is_deleted": false,
+      "starred_at": "2026-12-12T03:15:00Z",
+      "starred_repos": [
+        "oss-org-5/proj-17",
+        "tools-org-2/lib-17"
+      ],
+      "starred_topics": {
+        "oss-org-5/proj-17": [
+          "topic-2"
+        ],
+        "tools-org-2/lib-17": [
+          "domain-1"
+        ]
+      }
+    },
+    {
+      "actor_id": "demo-dev-18",
+      "created_at": "2024-09-20T00:00:00Z",
+      "public_repos": 16,
+      "original_repos": 9,
+      "contributions_total": 630,
+      "is_deleted": false,
+      "starred_at": "2026-12-12T06:15:00Z",
+      "starred_repos": [
+        "oss-org-0/proj-18",
+        "tools-org-3/lib-18"
+      ],
+      "starred_topics": {
+        "oss-org-0/proj-18": [
+          "topic-3"
+        ],
+        "tools-org-3/lib-18": [
+          "domain-2"
+        ]
+      }
+    },
+    {
+      "actor_id": "demo-dev-19",
+      "created_at": "2024-12-24T00:00:00Z",
+      "public_repos": 17,
+      "original_repos": 10,
+      "contributions_total": 655,
+      "is_deleted": false,
+      "starred_at": "2026-12-12T09:15:00Z",
+      "starred_repos": [
+        "oss-org-1/proj-19",
+        "tools-org-4/lib-19"
+      ],
+      "starred_topics": {
+        "oss-org-1/proj-19": [
+          "topic-4"
+        ],
+        "tools-org-4/lib-19": [
+          "domain-3"
+        ]
+      }
+    }
+  ],
+  "commits": [
+    {
+      "sha": "a1b2c3d4e5f60000",
+      "authored_at": "2026-12-01T09:00:00Z",
+      "author_id": "maint-0",
+      "message": "chore(module-0): update parser and tests",
+      "files": [
+        "src/module_0.py",
+        "tests/test_module_0.py"
+      ]
+    },
+    {
+      "sha": "a1b2c3d4e5f60001",
+      "authored_at": "2026-12-02T10:00:00Z",
+      "author_id": "maint-1",
+      "message": "chore(module-1): update parser and tests",
+      "files": [
+        "src/module_1.py",
+        "tests/test_module_1.py"
+      ]
+    },
+    {
+      "sha": "a1b2c3d4e5f60002",
+      "authored_at": "2026-12-03T11:00:00Z",
+      "author_id": "maint-2",
+      "message": "chore(module-2): update parser and tests",
+      "files": [
+        "src/module_2.py",
+        "tests/test_module_2.py"
+      ]
+    },
+    {
+      "sha": "a1b2c3d4e5f60003",
+      "authored_at": "2026-12-04T12:00:00Z",
+      "author_id": "maint-0",
+      "message": "chore(module-3): update parser and tests",
+      "files": [
+        "src/module_3.py",
+        "tests/test_module_3.py"
+      ]
+    },
+    {
+      "sha": "a1b2c3d4e5f60004",
+      "authored_at": "2026-12-05T13:00:00Z",
+      "author_id": "maint-1",
+      "message": "chore(module-4): update parser and tests",
+      "files": [
+        "src/module_4.py",
+        "tests/test_module_4.py"
+      ]
+    },
+    {
+      "sha": "a1b2c3d4e5f60005",
+      "authored_at": "2026-12-06T14:00:00Z",
+      "author_id": "maint-2",
+      "message": "chore(module-5): update parser and tests",
+      "files": [
+        "src/module_5.py",
+        "tests/test_module_5.py"
+      ]
+    },
+    {
+      "sha": "a1b2c3d4e5f60006",
+      "authored_at": "2026-12-07T15:00:00Z",
+      "author_id": "maint-0",
+      "message": "chore(module-6): update parser and tests",
+      "files": [
+        "src/module_6.py",
+        "tests/test_module_6.py"
+      ]
+    },
+    {
+      "sha": "a1b2c3d4e5f60007",
+      "authored_at": "2026-12-08T16:00:00Z",
+      "author_id": "maint-1",
+      "message": "chore(module-7): update parser and tests",
+      "files": [
+        "src/module_7.py",
+        "tests/test_module_7.py"
+      ]
+    },
+    {
+      "sha": "a1b2c3d4e5f60008",
+      "authored_at": "2026-12-09T09:00:00Z",
+      "author_id": "maint-2",
+      "message": "chore(module-8): update parser and tests",
+      "files": [
+        "src/module_8.py",
+        "tests/test_module_8.py"
+      ]
+    },
+    {
+      "sha": "a1b2c3d4e5f60009",
+      "authored_at": "2026-12-10T10:00:00Z",
+      "author_id": "maint-0",
+      "message": "chore(module-9): update parser and tests",
+      "files": [
+        "src/module_9.py",
+        "tests/test_module_9.py"
+      ]
+    },
+    {
+      "sha": "a1b2c3d4e5f6000a",
+      "authored_at": "2026-12-11T11:00:00Z",
+      "author_id": "maint-1",
+      "message": "chore(module-10): update parser and tests",
+      "files": [
+        "src/module_10.py",
+        "tests/test_module_10.py"
+      ]
+    },
+    {
+      "sha": "a1b2c3d4e5f6000b",
+      "authored_at": "2026-12-12T12:00:00Z",
+      "author_id": "maint-2",
+      "message": "chore(module-11): update parser and tests",
+      "files": [
+        "src/module_11.py",
+        "tests/test_module_11.py"
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "tag_name": "v1.0.0",
+      "published_at": "2026-12-10T10:00:00Z",
+      "asset_downloads": 1850
+    }
+  ],
+  "external_issue_authors": 45,
+  "external_pr_authors": 18,
+  "diverged_forks": 85,
+  "workflow_matrix_jobs": 2,
+  "external_catalysts": [
+    "2026-12-10T12:00:00Z"
+  ],
+  "packages": [],
+  "static_files": {
+    "SKILL.md": "---\nname: sample-skill\ndescription: Clean synthetic skill fixture.\n---\n# Sample Skill\nSummarize local markdown notes.\n",
+    "src/sample_skill.py": "def summarize(text: str) -> str:\n    return text.strip()[:200]\n"
+  },
+  "static_truncated": false,
+  "channels": [
+    {
+      "channel": "repo_meta",
+      "status": "ok",
+      "items": 1,
+      "note": ""
+    },
+    {
+      "channel": "stars_history",
+      "status": "ok",
+      "items": 30,
+      "note": ""
+    },
+    {
+      "channel": "events",
+      "status": "ok",
+      "items": 20,
+      "note": ""
+    },
+    {
+      "channel": "forks",
+      "status": "ok",
+      "items": 50,
+      "note": ""
+    },
+    {
+      "channel": "commits",
+      "status": "ok",
+      "items": 12,
+      "note": ""
+    }
+  ],
+  "api_calls_used": 9,
+  "api_calls_budget": 30
+}
